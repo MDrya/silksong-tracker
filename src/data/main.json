@@ -1072,18 +1072,6 @@
           "link": "https://hollowknight.wiki/w/Seafarer_Crest",
           "mapCategory": "crests",
           "type": "tool"
-        },
-        {
-          "act": 2,
-          "description": "Upgraded Seafarer Crest. Binding temporarily empowers its rending cuts.",
-          "flag": "Seafarer_v2",
-          "icon": "icons/Seafarer_Crest_Upgraded.png",
-          "id": "crest-seafarer-upgrade",
-          "label": "Seafarer Crest (Upgraded)",
-          "link": "https://hollowknight.wiki/w/Seafarer_Crest",
-          "mapCategory": "crests",
-          "type": "tool",
-          "upgradeOf": "crest-seafarer"
         }
       ],
       "label": "Crests"
@@ -1923,7 +1911,7 @@
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow tool. A pouch of Undersea salt that bursts on impact.",
+          "description": "Sea of Sorrow tool. Sold in the Pharloom Bay shop for 360 Rosaries, and also found in Scourer's Fort (Bay_Fort_11).",
           "flag": "Dustpilo",
           "icon": "icons/Saltpillo.png",
           "id": "red-saltpillo",
@@ -1934,7 +1922,7 @@
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow tool. A reel and lure that uses Silk to catch water-dwelling creatures.",
+          "description": "Sea of Sorrow tool. Used to catch reelbugs.",
           "flag": "Linecaster",
           "icon": "icons/Linecaster.png",
           "id": "red-linecaster",
@@ -2371,12 +2359,23 @@
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow tool. A sack of Undersea salt that strengthens charged Needle Strikes.",
+          "description": "Sea of Sorrow tool. Reward for the Retrieve Squib Jigs wish.",
           "flag": "Salt Satchel",
           "icon": "icons/Salt_Satchel.png",
           "id": "blue-salt-satchel",
           "label": "Salt Satchel",
           "link": "https://hollowknight.wiki/w/Salt_Satchel",
+          "mapCategory": "blue-tools",
+          "type": "tool"
+        },
+        {
+          "act": 2,
+          "description": "Sea of Sorrow tool. Found in the Drowned Depths, in the room where Plasmidia is fought.",
+          "flag": "Deep Pearl",
+          "icon": "icons/Deep_Pearl.png",
+          "id": "blue-deep-pearl",
+          "label": "Deep Pearl",
+          "link": "https://hollowknight.wiki/w/Deep_Pearl",
           "mapCategory": "blue-tools",
           "type": "tool"
         }
@@ -2638,7 +2637,7 @@
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow tool. Purchased from a shop in Pharloom Bay. Signals when treasure is nearby.",
+          "description": "Sea of Sorrow tool. Sold in the Pharloom Bay shop for 350 Rosaries. Signals when treasure is nearby.",
           "flag": "Treasure Tracker",
           "icon": "icons/Trextant.png",
           "id": "yellow-trextant",
