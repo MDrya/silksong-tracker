@@ -34,6 +34,10 @@ const COMMUNITY = [
     avatar: "misc/credits/gat.png",
     note: "Shared the map with the technical room names",
   },
+  {
+    name: "Hollow Knight Wiki",
+    note: "Sea of Sorrow area maps, uploaded to hollowknight.wiki by Redunderscore",
+  },
 ] as const satisfies readonly Credit[];
 
 const contributorsList = getHTMLElement("credits-contributors");

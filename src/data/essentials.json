@@ -140,8 +140,8 @@
           "mapCategory": "keys",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.201,
-            "y": 0.288,
+            "x": 0.162,
+            "y": 0.363,
             "zoom": 2
           },
           "showOnMap": true,
@@ -284,8 +284,8 @@
           "mapCategory": "keys",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.857,
-            "y": 0.392,
+            "x": 0.137,
+            "y": 0.523,
             "zoom": 2
           },
           "scene": "Bay_Island_Lab",
@@ -303,8 +303,8 @@
           "mapCategory": "keys",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.299,
-            "y": 0.975,
+            "x": 0.163,
+            "y": 0.976,
             "zoom": 2
           },
           "showOnMap": true,
@@ -321,8 +321,8 @@
           "mapCategory": "keys",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.217,
-            "y": 0.774,
+            "x": 0.3,
+            "y": 0.572,
             "zoom": 2
           },
           "showOnMap": true,
@@ -722,8 +722,8 @@
           "mapCategory": "memory-lockets",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.201,
-            "y": 0.288,
+            "x": 0.162,
+            "y": 0.363,
             "zoom": 2
           },
           "showOnMap": true,
@@ -751,8 +751,8 @@
           "mapCategory": "memory-lockets",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.466,
-            "y": 0.284,
+            "x": 0.377,
+            "y": 0.336,
             "zoom": 2
           },
           "showOnMap": true,
@@ -769,8 +769,8 @@
           "mapCategory": "memory-lockets",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.217,
-            "y": 0.774,
+            "x": 0.3,
+            "y": 0.572,
             "zoom": 2
           },
           "showOnMap": true,
@@ -1597,8 +1597,8 @@
           "mapCategory": "lures",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.217,
-            "y": 0.774,
+            "x": 0.3,
+            "y": 0.572,
             "zoom": 2
           },
           "showOnMap": true,
@@ -1615,8 +1615,8 @@
           "mapCategory": "lures",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.235,
-            "y": 0.75,
+            "x": 0.314,
+            "y": 0.543,
             "zoom": 2
           },
           "showOnMap": true,

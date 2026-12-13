@@ -15,8 +15,8 @@
           "mapCategory": "boss",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.821,
-            "y": 0.71,
+            "x": 0.856,
+            "y": 0.51,
             "zoom": 2
           },
           "showOnMap": true,
@@ -171,8 +171,8 @@
           "mapCategory": "boss",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.446,
-            "y": 0.405,
+            "x": 0.791,
+            "y": 0.127,
             "zoom": 2
           },
           "showOnMap": true,
@@ -499,8 +499,8 @@
           "mapCategory": "boss",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.804,
-            "y": 0.546,
+            "x": 0.094,
+            "y": 0.71,
             "zoom": 2
           },
           "required": 1,
@@ -518,8 +518,8 @@
           "mapCategory": "boss",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.249,
-            "y": 0.569,
+            "x": 0.632,
+            "y": 0.326,
             "zoom": 2
           },
           "showOnMap": true,

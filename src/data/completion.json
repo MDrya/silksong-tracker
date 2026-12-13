@@ -91,8 +91,8 @@
           "mapCategory": "relics",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.239,
-            "y": 0.82,
+            "x": 0.318,
+            "y": 0.628,
             "zoom": 2
           },
           "showOnMap": true,
@@ -242,8 +242,8 @@
           "mapCategory": "relics",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.438,
-            "y": 0.262,
+            "x": 0.354,
+            "y": 0.309,
             "zoom": 2
           },
           "showOnMap": true,
@@ -435,8 +435,8 @@
           "mapCategory": "cylinder",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.319,
-            "y": 0.482,
+            "x": 0.689,
+            "y": 0.22,
             "zoom": 2
           },
           "showOnMap": true,
@@ -907,8 +907,8 @@
           "link": "https://hollowknight.wiki/w/Materium",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.197,
-            "y": 0.156,
+            "x": 0.159,
+            "y": 0.202,
             "zoom": 2
           },
           "type": "materium"
@@ -923,8 +923,8 @@
           "link": "https://hollowknight.wiki/w/Materium",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.715,
-            "y": 0.746,
+            "x": 0.744,
+            "y": 0.543,
             "zoom": 2
           },
           "type": "materium"
@@ -949,8 +949,8 @@
           "link": "https://hollowknight.wiki/w/Materium",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.821,
-            "y": 0.71,
+            "x": 0.856,
+            "y": 0.51,
             "zoom": 2
           },
           "type": "materium"
@@ -1178,8 +1178,8 @@
           "mapCategory": "memento",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.217,
-            "y": 0.774,
+            "x": 0.3,
+            "y": 0.572,
             "zoom": 2
           },
           "showOnMap": true,
@@ -1951,22 +1951,34 @@
         },
         {
           "act": 2,
-          "description": "Sold by Shakra for 80 Rosaries.",
+          "description": "Sold by Squill in the Pharloom Bay shop (Bay_Shop) for 80 Rosaries.",
           "flag": "HasBayTownMap",
           "icon": "completion/Pharloom_Bay_Map.png",
           "id": "map-pharloom-bay",
           "label": "Pharloom Bay Map",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.162,
+            "y": 0.363,
+            "zoom": 2
+          },
           "type": "flag"
         },
         {
           "act": 2,
-          "description": "Sold by Shakra for 120 Rosaries.",
+          "description": "Sold by Squill in the Pharloom Bay shop (Bay_Shop) for 120 Rosaries.",
           "flag": "HasBaySeaMap",
           "icon": "completion/Island_Maps.png",
           "id": "map-island",
           "label": "Island Maps",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.162,
+            "y": 0.363,
+            "zoom": 2
+          },
           "type": "flag"
         },
         {
@@ -1979,8 +1991,8 @@
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.423,
-            "y": 0.222,
+            "x": 0.342,
+            "y": 0.261,
             "zoom": 2
           },
           "type": "flag"
@@ -1995,8 +2007,8 @@
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.031,
-            "y": 0.486,
+            "x": 0.457,
+            "y": 0.225,
             "zoom": 2
           },
           "type": "flag"
@@ -2011,8 +2023,8 @@
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.623,
-            "y": 0.373,
+            "x": 0.932,
+            "y": 0.09,
             "zoom": 2
           },
           "type": "flag"
@@ -2027,8 +2039,8 @@
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.857,
-            "y": 0.392,
+            "x": 0.137,
+            "y": 0.523,
             "zoom": 2
           },
           "type": "flag"
@@ -3082,8 +3094,8 @@
           "mapCategory": "arenas",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.221,
-            "y": 0.938,
+            "x": 0.1,
+            "y": 0.931,
             "zoom": 2
           },
           "scene": "Bay_Island_Test",
@@ -3113,8 +3125,8 @@
           "mapCategory": "arenas",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.446,
-            "y": 0.205,
+            "x": 0.361,
+            "y": 0.24,
             "zoom": 2
           },
           "scene": "Bay_Fort_04",
@@ -3132,8 +3144,8 @@
           "mapCategory": "arenas",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.428,
-            "y": 0.113,
+            "x": 0.346,
+            "y": 0.128,
             "zoom": 2
           },
           "scene": "Bay_Fort_08",
@@ -3151,8 +3163,8 @@
           "mapCategory": "arenas",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.411,
-            "y": 0.417,
+            "x": 0.763,
+            "y": 0.141,
             "zoom": 2
           },
           "scene": "Bay_Cave_11",
@@ -3170,8 +3182,8 @@
           "mapCategory": "arenas",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.587,
-            "y": 0.408,
+            "x": 0.903,
+            "y": 0.132,
             "zoom": 2
           },
           "scene": "Bay_Ship_06",
@@ -3189,8 +3201,8 @@
           "mapCategory": "arenas",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.539,
-            "y": 0.42,
+            "x": 0.864,
+            "y": 0.147,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -4391,8 +4403,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.202,
-            "y": 0.289,
+            "x": 0.163,
+            "y": 0.364,
             "zoom": 2
           },
           "scene": "Bay_01",
@@ -4409,8 +4421,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.167,
-            "y": 0.283,
+            "x": 0.135,
+            "y": 0.357,
             "zoom": 2
           },
           "scene": "Bay_House",
@@ -4427,8 +4439,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.431,
-            "y": 0.739,
+            "x": 0.447,
+            "y": 0.538,
             "zoom": 2
           },
           "scene": "Bay_Island_Tavern_Interior",
@@ -4456,8 +4468,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.217,
-            "y": 0.76,
+            "x": 0.3,
+            "y": 0.555,
             "zoom": 2
           },
           "scene": "Bay_Mansion_Interior_top",
@@ -4474,8 +4486,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.356,
-            "y": 0.272,
+            "x": 0.288,
+            "y": 0.322,
             "zoom": 2
           },
           "scene": "Bay_Fort_01b",
@@ -4492,8 +4504,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.402,
-            "y": 0.159,
+            "x": 0.325,
+            "y": 0.184,
             "zoom": 2
           },
           "scene": "Bay_Fort_12",
@@ -4510,8 +4522,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.46,
-            "y": 0.168,
+            "x": 0.372,
+            "y": 0.195,
             "zoom": 2
           },
           "scene": "Bay_Fort_14",
@@ -4528,8 +4540,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.344,
-            "y": 0.492,
+            "x": 0.709,
+            "y": 0.232,
             "zoom": 2
           },
           "scene": "Bay_Cave_07",
@@ -4546,8 +4558,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.403,
-            "y": 0.43,
+            "x": 0.756,
+            "y": 0.157,
             "zoom": 2
           },
           "scene": "Bay_Cave_11",
@@ -4564,8 +4576,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.199,
-            "y": 0.474,
+            "x": 0.592,
+            "y": 0.211,
             "zoom": 2
           },
           "scene": "Bay_Cave_Sub",
@@ -4582,8 +4594,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.676,
-            "y": 0.371,
+            "x": 0.975,
+            "y": 0.087,
             "zoom": 2
           },
           "scene": "Bay_Ship_01",
@@ -4600,8 +4612,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.642,
-            "y": 0.389,
+            "x": 0.947,
+            "y": 0.109,
             "zoom": 2
           },
           "scene": "Bay_Ship_09",
@@ -4618,8 +4630,8 @@
           "mapCategory": "benches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.868,
-            "y": 0.549,
+            "x": 0.146,
+            "y": 0.714,
             "zoom": 2
           },
           "scene": "Bay_Island_Basement",
@@ -5061,8 +5073,8 @@
           "mapCategory": "rosary-items",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.2,
-            "y": 0.211,
+            "x": 0.161,
+            "y": 0.269,
             "zoom": 2
           },
           "scene": "Bay_02",
@@ -5080,8 +5092,8 @@
           "mapCategory": "rosary-items",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.214,
-            "y": 0.729,
+            "x": 0.297,
+            "y": 0.517,
             "zoom": 2
           },
           "scene": "Bay_Mansion",
@@ -5099,8 +5111,8 @@
           "mapCategory": "rosary-items",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.206,
-            "y": 0.414,
+            "x": 0.598,
+            "y": 0.138,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -5118,8 +5130,8 @@
           "mapCategory": "rosary-items",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.823,
-            "y": 0.582,
+            "x": 0.109,
+            "y": 0.754,
             "zoom": 2
           },
           "scene": "Bay_Island",
@@ -8023,8 +8035,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.189,
-            "y": 0.262,
+            "x": 0.152,
+            "y": 0.331,
             "zoom": 2
           },
           "maximum": 0,
@@ -8043,8 +8055,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.222,
-            "y": 0.256,
+            "x": 0.179,
+            "y": 0.324,
             "zoom": 2
           },
           "maximum": 0,
@@ -8063,8 +8075,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.223,
-            "y": 0.257,
+            "x": 0.18,
+            "y": 0.325,
             "zoom": 2
           },
           "maximum": 0,
@@ -8083,8 +8095,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.218,
-            "y": 0.213,
+            "x": 0.176,
+            "y": 0.272,
             "zoom": 2
           },
           "required": 0,
@@ -8103,8 +8115,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.219,
-            "y": 0.213,
+            "x": 0.177,
+            "y": 0.272,
             "zoom": 2
           },
           "required": 0,
@@ -8123,8 +8135,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.214,
-            "y": 0.162,
+            "x": 0.172,
+            "y": 0.21,
             "zoom": 2
           },
           "required": 0,
@@ -8143,8 +8155,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.214,
-            "y": 0.162,
+            "x": 0.172,
+            "y": 0.21,
             "zoom": 2
           },
           "required": 0,
@@ -8163,8 +8175,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.572,
-            "y": 0.76,
+            "x": 0.625,
+            "y": 0.563,
             "zoom": 2
           },
           "maximum": 0,
@@ -8183,8 +8195,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.537,
-            "y": 0.72,
+            "x": 0.596,
+            "y": 0.515,
             "zoom": 2
           },
           "maximum": 0,
@@ -8203,8 +8215,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.479,
-            "y": 0.211,
+            "x": 0.387,
+            "y": 0.247,
             "zoom": 2
           },
           "maximum": 0,
@@ -8223,8 +8235,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.48,
-            "y": 0.211,
+            "x": 0.388,
+            "y": 0.247,
             "zoom": 2
           },
           "maximum": 0,
@@ -8243,8 +8255,8 @@
           "mapCategory": "hanging-rosary-strings",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.652,
-            "y": 0.42,
+            "x": 0.956,
+            "y": 0.147,
             "zoom": 2
           },
           "maximum": 0,
@@ -12202,8 +12214,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.195,
-            "y": 0.187,
+            "x": 0.157,
+            "y": 0.24,
             "zoom": 2
           },
           "scene": "Bay_02",
@@ -12221,8 +12233,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.153,
-            "y": 0.272,
+            "x": 0.123,
+            "y": 0.343,
             "zoom": 2
           },
           "scene": "Bay_03",
@@ -12240,8 +12252,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.019,
-            "y": 0.254,
+            "x": 0.015,
+            "y": 0.321,
             "zoom": 2
           },
           "scene": "Bay_04",
@@ -12259,8 +12271,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.271,
-            "y": 0.112,
+            "x": 0.218,
+            "y": 0.149,
             "zoom": 2
           },
           "scene": "Bay_05",
@@ -12278,8 +12290,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.269,
-            "y": 0.12,
+            "x": 0.217,
+            "y": 0.159,
             "zoom": 2
           },
           "scene": "Bay_05",
@@ -12297,8 +12309,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.266,
-            "y": 0.12,
+            "x": 0.214,
+            "y": 0.159,
             "zoom": 2
           },
           "scene": "Bay_05",
@@ -12316,8 +12328,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.274,
-            "y": 0.105,
+            "x": 0.221,
+            "y": 0.14,
             "zoom": 2
           },
           "scene": "Bay_05",
@@ -12335,8 +12347,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.281,
-            "y": 0.096,
+            "x": 0.226,
+            "y": 0.129,
             "zoom": 2
           },
           "scene": "Bay_05",
@@ -12354,8 +12366,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.278,
-            "y": 0.122,
+            "x": 0.224,
+            "y": 0.161,
             "zoom": 2
           },
           "scene": "Bay_05",
@@ -12373,8 +12385,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.246,
-            "y": 0.09,
+            "x": 0.198,
+            "y": 0.122,
             "zoom": 2
           },
           "scene": "Bay_05",
@@ -12392,8 +12404,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.707,
-            "y": 0.787,
+            "x": 0.738,
+            "y": 0.592,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -12411,8 +12423,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.545,
-            "y": 0.751,
+            "x": 0.603,
+            "y": 0.552,
             "zoom": 2
           },
           "scene": "Bay_Island_Twins",
@@ -12430,8 +12442,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.543,
-            "y": 0.739,
+            "x": 0.601,
+            "y": 0.538,
             "zoom": 2
           },
           "scene": "Bay_Island_Twins",
@@ -12449,8 +12461,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.233,
-            "y": 0.784,
+            "x": 0.313,
+            "y": 0.584,
             "zoom": 2
           },
           "scene": "Bay_Mansion",
@@ -12468,8 +12480,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.197,
-            "y": 0.772,
+            "x": 0.284,
+            "y": 0.569,
             "zoom": 2
           },
           "scene": "Bay_Mansion",
@@ -12487,8 +12499,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.229,
-            "y": 0.807,
+            "x": 0.309,
+            "y": 0.612,
             "zoom": 2
           },
           "scene": "Bay_Mansion_Basement",
@@ -12506,8 +12518,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.229,
-            "y": 0.792,
+            "x": 0.309,
+            "y": 0.594,
             "zoom": 2
           },
           "scene": "Bay_Mansion_Interior",
@@ -12525,8 +12537,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.207,
-            "y": 0.776,
+            "x": 0.292,
+            "y": 0.574,
             "zoom": 2
           },
           "scene": "Bay_Mansion_Interior",
@@ -12544,8 +12556,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.383,
-            "y": 0.282,
+            "x": 0.31,
+            "y": 0.334,
             "zoom": 2
           },
           "scene": "Bay_Fort_01",
@@ -12563,8 +12575,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.385,
-            "y": 0.28,
+            "x": 0.312,
+            "y": 0.331,
             "zoom": 2
           },
           "scene": "Bay_Fort_02",
@@ -12582,8 +12594,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.419,
-            "y": 0.232,
+            "x": 0.339,
+            "y": 0.273,
             "zoom": 2
           },
           "scene": "Bay_Fort_03",
@@ -12601,8 +12613,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.375,
-            "y": 0.25,
+            "x": 0.303,
+            "y": 0.295,
             "zoom": 2
           },
           "scene": "Bay_Fort_06",
@@ -12620,8 +12632,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.439,
-            "y": 0.284,
+            "x": 0.355,
+            "y": 0.336,
             "zoom": 2
           },
           "scene": "Bay_Fort_07",
@@ -12639,8 +12651,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.433,
-            "y": 0.111,
+            "x": 0.35,
+            "y": 0.126,
             "zoom": 2
           },
           "scene": "Bay_Fort_08",
@@ -12658,8 +12670,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.416,
-            "y": 0.104,
+            "x": 0.337,
+            "y": 0.117,
             "zoom": 2
           },
           "scene": "Bay_Fort_08",
@@ -12677,8 +12689,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.471,
-            "y": 0.15,
+            "x": 0.381,
+            "y": 0.173,
             "zoom": 2
           },
           "scene": "Bay_Fort_10",
@@ -12696,8 +12708,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.419,
-            "y": 0.231,
+            "x": 0.339,
+            "y": 0.272,
             "zoom": 2
           },
           "scene": "Bay_Fort_11",
@@ -12715,8 +12727,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.468,
-            "y": 0.149,
+            "x": 0.378,
+            "y": 0.172,
             "zoom": 2
           },
           "scene": "Bay_Fort_13",
@@ -12734,8 +12746,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.178,
-            "y": 0.421,
+            "x": 0.575,
+            "y": 0.146,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -12753,8 +12765,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.248,
-            "y": 0.435,
+            "x": 0.631,
+            "y": 0.163,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -12772,8 +12784,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.182,
-            "y": 0.423,
+            "x": 0.578,
+            "y": 0.149,
             "zoom": 2
           },
           "scene": "Bay_Cave_06",
@@ -12791,8 +12803,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.174,
-            "y": 0.477,
+            "x": 0.572,
+            "y": 0.214,
             "zoom": 2
           },
           "scene": "Bay_Cave_06",
@@ -12810,8 +12822,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.395,
-            "y": 0.429,
+            "x": 0.75,
+            "y": 0.156,
             "zoom": 2
           },
           "scene": "Bay_Cave_11",
@@ -12829,8 +12841,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.275,
-            "y": 0.542,
+            "x": 0.653,
+            "y": 0.293,
             "zoom": 2
           },
           "scene": "Bay_Cave_12",
@@ -12848,8 +12860,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.181,
-            "y": 0.477,
+            "x": 0.577,
+            "y": 0.214,
             "zoom": 2
           },
           "scene": "Bay_Cave_Sub",
@@ -12867,8 +12879,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.655,
-            "y": 0.377,
+            "x": 0.958,
+            "y": 0.094,
             "zoom": 2
           },
           "scene": "Bay_Ship_01",
@@ -12886,8 +12898,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.62,
-            "y": 0.377,
+            "x": 0.93,
+            "y": 0.094,
             "zoom": 2
           },
           "scene": "Bay_Ship_01",
@@ -12905,8 +12917,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.585,
-            "y": 0.396,
+            "x": 0.902,
+            "y": 0.117,
             "zoom": 2
           },
           "scene": "Bay_Ship_02",
@@ -12924,8 +12936,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.607,
-            "y": 0.377,
+            "x": 0.919,
+            "y": 0.094,
             "zoom": 2
           },
           "scene": "Bay_Ship_02",
@@ -12943,8 +12955,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.596,
-            "y": 0.377,
+            "x": 0.91,
+            "y": 0.094,
             "zoom": 2
           },
           "scene": "Bay_Ship_02",
@@ -12962,8 +12974,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.587,
-            "y": 0.377,
+            "x": 0.903,
+            "y": 0.094,
             "zoom": 2
           },
           "scene": "Bay_Ship_02",
@@ -12981,8 +12993,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.558,
-            "y": 0.38,
+            "x": 0.88,
+            "y": 0.098,
             "zoom": 2
           },
           "scene": "Bay_Ship_03",
@@ -13000,8 +13012,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.648,
-            "y": 0.423,
+            "x": 0.952,
+            "y": 0.15,
             "zoom": 2
           },
           "scene": "Bay_Ship_04",
@@ -13019,8 +13031,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.624,
-            "y": 0.428,
+            "x": 0.933,
+            "y": 0.156,
             "zoom": 2
           },
           "scene": "Bay_Ship_04",
@@ -13038,8 +13050,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.652,
-            "y": 0.419,
+            "x": 0.956,
+            "y": 0.145,
             "zoom": 2
           },
           "scene": "Bay_Ship_04",
@@ -13057,8 +13069,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.664,
-            "y": 0.385,
+            "x": 0.965,
+            "y": 0.104,
             "zoom": 2
           },
           "scene": "Bay_Ship_05",
@@ -13076,8 +13088,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.521,
-            "y": 0.395,
+            "x": 0.85,
+            "y": 0.116,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -13095,8 +13107,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.556,
-            "y": 0.409,
+            "x": 0.878,
+            "y": 0.133,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -13114,8 +13126,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.543,
-            "y": 0.412,
+            "x": 0.868,
+            "y": 0.137,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -13133,8 +13145,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.577,
-            "y": 0.401,
+            "x": 0.895,
+            "y": 0.124,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -13152,8 +13164,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.532,
-            "y": 0.403,
+            "x": 0.859,
+            "y": 0.126,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -13171,8 +13183,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.561,
-            "y": 0.402,
+            "x": 0.882,
+            "y": 0.125,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -13190,8 +13202,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.818,
-            "y": 0.583,
+            "x": 0.105,
+            "y": 0.755,
             "zoom": 2
           },
           "scene": "Bay_Island",
@@ -13209,8 +13221,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.823,
-            "y": 0.583,
+            "x": 0.109,
+            "y": 0.755,
             "zoom": 2
           },
           "scene": "Bay_Island",
@@ -13228,8 +13240,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.871,
-            "y": 0.549,
+            "x": 0.148,
+            "y": 0.714,
             "zoom": 2
           },
           "scene": "Bay_Island_Basement",
@@ -13247,8 +13259,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.804,
-            "y": 0.546,
+            "x": 0.094,
+            "y": 0.71,
             "zoom": 2
           },
           "scene": "Bay_Island_Basement_boss",
@@ -13266,8 +13278,8 @@
           "mapCategory": "breakable-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.804,
-            "y": 0.546,
+            "x": 0.094,
+            "y": 0.71,
             "zoom": 2
           },
           "scene": "Bay_Island_Basement_boss",
@@ -13571,8 +13583,8 @@
           "mapCategory": "rosary-caches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.261,
-            "y": 0.118,
+            "x": 0.21,
+            "y": 0.156,
             "zoom": 2
           },
           "required": 2,
@@ -13591,8 +13603,8 @@
           "mapCategory": "rosary-caches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.715,
-            "y": 0.746,
+            "x": 0.744,
+            "y": 0.543,
             "zoom": 2
           },
           "maximum": 0,
@@ -13611,8 +13623,8 @@
           "mapCategory": "rosary-caches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.718,
-            "y": 0.798,
+            "x": 0.747,
+            "y": 0.606,
             "zoom": 2
           },
           "maximum": 0,
@@ -13631,8 +13643,8 @@
           "mapCategory": "rosary-caches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.221,
-            "y": 0.741,
+            "x": 0.303,
+            "y": 0.532,
             "zoom": 2
           },
           "scene": "Bay_Mansion",
@@ -13650,8 +13662,8 @@
           "mapCategory": "rosary-caches",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.225,
-            "y": 0.741,
+            "x": 0.306,
+            "y": 0.532,
             "zoom": 2
           },
           "scene": "Bay_Mansion",
@@ -17465,8 +17477,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.153,
-            "y": 0.284,
+            "x": 0.123,
+            "y": 0.358,
             "zoom": 2
           },
           "maximum": 0,
@@ -17485,8 +17497,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.153,
-            "y": 0.283,
+            "x": 0.123,
+            "y": 0.357,
             "zoom": 2
           },
           "maximum": 0,
@@ -17505,8 +17517,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.249,
-            "y": 0.096,
+            "x": 0.201,
+            "y": 0.129,
             "zoom": 2
           },
           "maximum": 0,
@@ -17525,8 +17537,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.717,
-            "y": 0.741,
+            "x": 0.746,
+            "y": 0.536,
             "zoom": 2
           },
           "maximum": 0,
@@ -17545,8 +17557,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.716,
-            "y": 0.741,
+            "x": 0.745,
+            "y": 0.536,
             "zoom": 2
           },
           "maximum": 0,
@@ -17565,8 +17577,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.717,
-            "y": 0.741,
+            "x": 0.746,
+            "y": 0.536,
             "zoom": 2
           },
           "maximum": 0,
@@ -17585,8 +17597,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.376,
-            "y": 0.249,
+            "x": 0.304,
+            "y": 0.294,
             "zoom": 2
           },
           "maximum": 0,
@@ -17605,8 +17617,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.378,
-            "y": 0.251,
+            "x": 0.306,
+            "y": 0.296,
             "zoom": 2
           },
           "maximum": 0,
@@ -17625,8 +17637,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.378,
-            "y": 0.248,
+            "x": 0.306,
+            "y": 0.292,
             "zoom": 2
           },
           "maximum": 0,
@@ -17645,8 +17657,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.427,
-            "y": 0.264,
+            "x": 0.345,
+            "y": 0.312,
             "zoom": 2
           },
           "maximum": 0,
@@ -17665,8 +17677,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.404,
-            "y": 0.127,
+            "x": 0.327,
+            "y": 0.145,
             "zoom": 2
           },
           "scene": "Bay_Fort_12",
@@ -17684,8 +17696,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.406,
-            "y": 0.127,
+            "x": 0.328,
+            "y": 0.145,
             "zoom": 2
           },
           "scene": "Bay_Fort_12",
@@ -17703,8 +17715,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.445,
-            "y": 0.137,
+            "x": 0.36,
+            "y": 0.158,
             "zoom": 2
           },
           "maximum": 0,
@@ -17723,8 +17735,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.169,
-            "y": 0.363,
+            "x": 0.568,
+            "y": 0.076,
             "zoom": 2
           },
           "maximum": 0,
@@ -17743,8 +17755,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.17,
-            "y": 0.363,
+            "x": 0.569,
+            "y": 0.076,
             "zoom": 2
           },
           "maximum": 0,
@@ -17763,8 +17775,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.249,
-            "y": 0.454,
+            "x": 0.632,
+            "y": 0.186,
             "zoom": 2
           },
           "maximum": 0,
@@ -17783,8 +17795,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.25,
-            "y": 0.456,
+            "x": 0.633,
+            "y": 0.189,
             "zoom": 2
           },
           "maximum": 0,
@@ -17803,8 +17815,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.587,
-            "y": 0.402,
+            "x": 0.903,
+            "y": 0.125,
             "zoom": 2
           },
           "maximum": 0,
@@ -17823,8 +17835,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.674,
-            "y": 0.424,
+            "x": 0.973,
+            "y": 0.152,
             "zoom": 2
           },
           "maximum": 0,
@@ -17843,8 +17855,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.544,
-            "y": 0.403,
+            "x": 0.868,
+            "y": 0.126,
             "zoom": 2
           },
           "maximum": 0,
@@ -17863,8 +17875,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.544,
-            "y": 0.404,
+            "x": 0.868,
+            "y": 0.127,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -17882,8 +17894,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.544,
-            "y": 0.404,
+            "x": 0.868,
+            "y": 0.127,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -17901,8 +17913,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.544,
-            "y": 0.404,
+            "x": 0.868,
+            "y": 0.127,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -17920,8 +17932,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.835,
-            "y": 0.54,
+            "x": 0.119,
+            "y": 0.703,
             "zoom": 2
           },
           "maximum": 0,
@@ -17940,8 +17952,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.835,
-            "y": 0.537,
+            "x": 0.119,
+            "y": 0.699,
             "zoom": 2
           },
           "maximum": 0,
@@ -17960,8 +17972,8 @@
           "mapCategory": "shell-shard-fossils",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.836,
-            "y": 0.534,
+            "x": 0.12,
+            "y": 0.695,
             "zoom": 2
           },
           "maximum": 0,
@@ -19907,8 +19919,8 @@
           "mapCategory": "levers",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.374,
-            "y": 0.241,
+            "x": 0.303,
+            "y": 0.284,
             "zoom": 2
           },
           "scene": "Bay_Fort_06",
@@ -19926,8 +19938,8 @@
           "mapCategory": "levers",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.476,
-            "y": 0.166,
+            "x": 0.385,
+            "y": 0.193,
             "zoom": 2
           },
           "scene": "Bay_Fort_10",
@@ -19945,8 +19957,8 @@
           "mapCategory": "levers",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.197,
-            "y": 0.465,
+            "x": 0.59,
+            "y": 0.2,
             "zoom": 2
           },
           "scene": "Bay_Cave_Sub",
@@ -19964,8 +19976,8 @@
           "mapCategory": "levers",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.196,
-            "y": 0.472,
+            "x": 0.59,
+            "y": 0.208,
             "zoom": 2
           },
           "scene": "Bay_Cave_Sub",
@@ -19983,8 +19995,8 @@
           "mapCategory": "levers",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.851,
-            "y": 0.531,
+            "x": 0.132,
+            "y": 0.692,
             "zoom": 2
           },
           "scene": "Bay_Island",
@@ -20002,8 +20014,8 @@
           "mapCategory": "levers",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.9,
-            "y": 0.596,
+            "x": 0.171,
+            "y": 0.771,
             "zoom": 2
           },
           "scene": "Bay_Island",
@@ -20021,8 +20033,8 @@
           "mapCategory": "levers",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.82,
-            "y": 0.504,
+            "x": 0.107,
+            "y": 0.659,
             "zoom": 2
           },
           "scene": "Bay_Island",
@@ -21756,8 +21768,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.706,
-            "y": 0.791,
+            "x": 0.737,
+            "y": 0.597,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -21775,8 +21787,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.705,
-            "y": 0.791,
+            "x": 0.736,
+            "y": 0.597,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -21794,8 +21806,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.703,
-            "y": 0.773,
+            "x": 0.735,
+            "y": 0.575,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -21813,8 +21825,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.702,
-            "y": 0.773,
+            "x": 0.734,
+            "y": 0.575,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -21832,8 +21844,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.712,
-            "y": 0.747,
+            "x": 0.742,
+            "y": 0.544,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -21851,8 +21863,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.714,
-            "y": 0.748,
+            "x": 0.744,
+            "y": 0.545,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -21870,8 +21882,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.714,
-            "y": 0.804,
+            "x": 0.744,
+            "y": 0.613,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -21889,8 +21901,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.719,
-            "y": 0.797,
+            "x": 0.748,
+            "y": 0.605,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -21908,8 +21920,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.226,
-            "y": 0.414,
+            "x": 0.614,
+            "y": 0.138,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -21927,8 +21939,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.242,
-            "y": 0.419,
+            "x": 0.627,
+            "y": 0.144,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -21946,8 +21958,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.238,
-            "y": 0.419,
+            "x": 0.623,
+            "y": 0.144,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -21965,8 +21977,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.221,
-            "y": 0.419,
+            "x": 0.61,
+            "y": 0.144,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -21984,8 +21996,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.21,
-            "y": 0.416,
+            "x": 0.601,
+            "y": 0.14,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -22003,8 +22015,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.22,
-            "y": 0.414,
+            "x": 0.609,
+            "y": 0.138,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -22022,8 +22034,8 @@
           "mapCategory": "coral-walls",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.231,
-            "y": 0.424,
+            "x": 0.618,
+            "y": 0.15,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -22579,8 +22591,8 @@
           "mapCategory": "silk-grub-cocoons",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.47,
-            "y": 0.203,
+            "x": 0.38,
+            "y": 0.238,
             "zoom": 2
           },
           "scene": "Bay_Fort_04",
@@ -22598,8 +22610,8 @@
           "mapCategory": "silk-grub-cocoons",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.47,
-            "y": 0.202,
+            "x": 0.38,
+            "y": 0.237,
             "zoom": 2
           },
           "scene": "Bay_Fort_04",
@@ -22617,8 +22629,8 @@
           "mapCategory": "silk-grub-cocoons",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.469,
-            "y": 0.202,
+            "x": 0.379,
+            "y": 0.237,
             "zoom": 2
           },
           "scene": "Bay_Fort_04",
@@ -22946,8 +22958,8 @@
           "mapCategory": "chests",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.446,
-            "y": 0.167,
+            "x": 0.361,
+            "y": 0.194,
             "zoom": 2
           },
           "scene": "Bay_Fort_14",
@@ -22965,8 +22977,8 @@
           "mapCategory": "chests",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.589,
-            "y": 0.41,
+            "x": 0.905,
+            "y": 0.135,
             "zoom": 2
           },
           "scene": "Bay_Ship_02",
