@@ -549,7 +549,7 @@
         },
         {
           "act": 2,
-          "description": "Help the reelers lost near Gamorga. Travel to their raft with the Boatbug of Pharloom Bay.",
+          "description": "Offered by Peep, the lookout at the Salty Shell. Help the reelers lost near Gamorga by travelling to their raft with the Boatbug of Pharloom Bay.",
           "flag": "Obtain Lightning Shield",
           "icon": "quest/wayfarer.png",
           "id": "wish-bugs-adrift",
@@ -635,7 +635,7 @@
         },
         {
           "act": 2,
-          "description": "Gather 6 Groll Eggs from the cliffs above Pharloom Bay (Bay_02) and turn them in at the Pharloom Bay wishwall. Rewards a Pale Rosary Necklace.",
+          "description": "Gather 6 Groll Eggs from the cliffs above Pharloom Bay (Bay_02) and turn them in at the Pharloom Bay wishwall. Rewards a Heavy Rosary Necklace.",
           "flag": "Bay Gull Eggs",
           "icon": "quest/Gather.png",
           "id": "wish-egg-gathering",
@@ -853,7 +853,7 @@
         },
         {
           "act": 2,
-          "description": "Hunt Abersham atop The Pillars and bring its Groll Plume to Gurly at the Salty Shell.",
+          "description": "Hunt Abersham atop The Pillars and bring its Groll Plume to Gurly at the Salty Shell. Rewards a Pale Rosary Necklace.",
           "flag": "Giant Gull Hunt",
           "icon": "quest/Grand_Hunt_Quest_Icon.png",
           "id": "wish-abersham-the-insatiable-2",
@@ -959,22 +959,6 @@
             "zoom": 2
           },
           "type": "quest"
-        },
-        {
-          "act": 2,
-          "description": "Donate 580 Rosaries at the Pharloom Bay wishwall to rebuild the town.",
-          "flag": "Bay Donation 2",
-          "icon": "quest/donate.png",
-          "id": "wish-rebuilding-the-bay",
-          "label": "Rebuilding the Bay",
-          "link": "https://hollowknight.wiki/w/Wishes",
-          "mapViewer": {
-            "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.15,
-            "y": 0.358,
-            "zoom": 2
-          },
-          "type": "quest"
         }
       ],
       "label": "Donate Wishes"
@@ -1057,7 +1041,7 @@
         },
         {
           "act": 2,
-          "description": "Courier delivery: bring 5 supplies to Brack in Pharloom Bay. Rewards 410 Rosaries.",
+          "description": "Courier delivery from Couriers Tipp and Pill in Bellhart: bring 5 supplies to Brack in Pharloom Bay. Talk to them after reaching Pharloom Bay to open it. Rewards 410 Rosaries (480 in Act 3).",
           "flag": "Courier Delivery Bay",
           "icon": "quest/Delivery.png",
           "id": "wish-pharloom-bay-supplies",

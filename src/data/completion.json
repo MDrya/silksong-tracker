@@ -5083,11 +5083,11 @@
         },
         {
           "act": 2,
-          "description": "Pale Rosary Necklace in Saltbreak Manor (Bay_Mansion), in the middle of the room.",
+          "description": "Heavy Rosary Necklace in Saltbreak Manor (Bay_Mansion), in the middle of the room.",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-bay-mansion-collectable-item-pickup",
-          "label": "Pale Rosary Necklace: Saltbreak Manor #1",
+          "label": "Heavy Rosary Necklace: Saltbreak Manor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-items",
           "mapViewer": {
