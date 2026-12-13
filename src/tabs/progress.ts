@@ -986,6 +986,7 @@ function getItemStatus(
 
     case "relic":
     case "materium":
+    case "reelbug":
     case "device": {
       isDone = value === "deposited";
       isAccepted = value === "collected";

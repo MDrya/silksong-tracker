@@ -129,6 +129,7 @@
                   "enum": [
                     "relic",
                     "materium",
+                    "reelbug",
                     "device",
                     "flag",
                     "quill",

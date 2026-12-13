@@ -369,6 +369,30 @@ export function getSaveDataValue(
       return false;
     }
 
+    // Saves from before the Sea of Sorrow update have no "ReelbugsDeposited" list.
+    case "reelbug": {
+      const deposited = playerDataExpanded["ReelbugsDeposited"];
+      if (
+        isObject(deposited)
+        && isArray(deposited["savedData"])
+        && deposited["savedData"].some(
+          (element) => isObject(element) && element["Name"] === item.flag,
+        )
+      ) {
+        return "deposited";
+      }
+
+      const entry = playerData.Collectables.savedData.find(
+        (element) => element.Name === item.flag,
+      );
+      if (entry === undefined) {
+        return false;
+      }
+
+      const { Amount } = entry.Data;
+      return typeof Amount === "number" && Amount > 0 ? "collected" : false;
+    }
+
     // Materium, Farsight, etc.
     case "device": {
       const { scene, flag, relatedFlag } = item;

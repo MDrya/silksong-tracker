@@ -139,6 +139,12 @@ interface ItemMaterium extends ItemBase {
   readonly flag: string;
 }
 
+/** Reelbug caught with the Linecaster, deposited on the reelbug board. */
+interface ItemReelbug extends ItemBase {
+  readonly type: "reelbug";
+  readonly flag: string;
+}
+
 interface ItemDevice extends ItemBase {
   readonly type: "device";
   readonly scene: string;
@@ -206,6 +212,7 @@ export type Item =
   | ItemJournal
   | ItemRelic
   | ItemMaterium
+  | ItemReelbug
   | ItemDevice
   | ItemBoss
   | ItemAnyOf;
