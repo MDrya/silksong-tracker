@@ -1061,6 +1061,29 @@
           },
           "showOnMap": true,
           "type": "tool"
+        },
+        {
+          "act": 2,
+          "description": "Skewer enemies with the needle and follow up with rending cuts.",
+          "flag": "Seafarer",
+          "icon": "icons/Seafarer_Crest.png",
+          "id": "crest-seafarer",
+          "label": "Seafarer Crest",
+          "link": "https://hollowknight.wiki/w/Seafarer_Crest",
+          "mapCategory": "crests",
+          "type": "tool"
+        },
+        {
+          "act": 2,
+          "description": "Upgraded Seafarer Crest. Binding temporarily empowers its rending cuts.",
+          "flag": "Seafarer_v2",
+          "icon": "icons/Seafarer_Crest_Upgraded.png",
+          "id": "crest-seafarer-upgrade",
+          "label": "Seafarer Crest (Upgraded)",
+          "link": "https://hollowknight.wiki/w/Seafarer_Crest",
+          "mapCategory": "crests",
+          "type": "tool",
+          "upgradeOf": "crest-seafarer"
         }
       ],
       "label": "Crests"
@@ -1897,6 +1920,28 @@
           "showOnMap": true,
 
           "type": "tool"
+        },
+        {
+          "act": 2,
+          "description": "Sea of Sorrow tool. A pouch of Undersea salt that bursts on impact.",
+          "flag": "Dustpilo",
+          "icon": "icons/Saltpillo.png",
+          "id": "red-saltpillo",
+          "label": "Saltpillo",
+          "link": "https://hollowknight.wiki/w/Saltpillo",
+          "mapCategory": "red-tools",
+          "type": "tool"
+        },
+        {
+          "act": 2,
+          "description": "Sea of Sorrow tool. A reel and lure that uses Silk to catch water-dwelling creatures.",
+          "flag": "Linecaster",
+          "icon": "icons/Linecaster.png",
+          "id": "red-linecaster",
+          "label": "Linecaster",
+          "link": "https://hollowknight.wiki/w/Linecaster",
+          "mapCategory": "red-tools",
+          "type": "tool"
         }
       ],
       "label": "Red Tools"
@@ -2323,6 +2368,17 @@
           "showOnMap": true,
 
           "type": "tool"
+        },
+        {
+          "act": 2,
+          "description": "Sea of Sorrow tool. A sack of Undersea salt that strengthens charged Needle Strikes.",
+          "flag": "Salt Satchel",
+          "icon": "icons/Salt_Satchel.png",
+          "id": "blue-salt-satchel",
+          "label": "Salt Satchel",
+          "link": "https://hollowknight.wiki/w/Salt_Satchel",
+          "mapCategory": "blue-tools",
+          "type": "tool"
         }
       ],
       "label": "Blue Tools"
@@ -2578,6 +2634,17 @@
           },
           "showOnMap": true,
 
+          "type": "tool"
+        },
+        {
+          "act": 2,
+          "description": "Sea of Sorrow tool. Purchased from a shop in Pharloom Bay. Signals when treasure is nearby.",
+          "flag": "Treasure Tracker",
+          "icon": "icons/Trextant.png",
+          "id": "yellow-trextant",
+          "label": "Trextant",
+          "link": "https://hollowknight.wiki/w/Trextant",
+          "mapCategory": "yellow-tools",
           "type": "tool"
         }
       ],
