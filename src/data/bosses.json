@@ -477,6 +477,18 @@
         {
           "act": 2,
           "description": "Boss from the Sea of Sorrow update.",
+          "flag": "Blueblood Whale",
+          "icon": "boss/Plasmalax.png",
+          "id": "plasmalax",
+          "label": "Plasmalax",
+          "link": "https://hollowknight.wiki/w/Plasmalax",
+          "mapCategory": "boss",
+          "required": 1,
+          "type": "journal"
+        },
+        {
+          "act": 2,
+          "description": "Boss from the Sea of Sorrow update.",
           "flag": "defeatedBlueAngel",
           "icon": "boss/Plasmidia.png",
           "id": "plasmidia",
