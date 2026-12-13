@@ -3097,8 +3097,8 @@
           "link": "https://hollowknight.wiki/w/Abersham_the_Insatiable",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.856,
-            "y": 0.51,
+            "x": 0.858,
+            "y": 0.52,
             "zoom": 2
           },
           "required": 1,
@@ -3127,8 +3127,8 @@
           "link": "https://hollowknight.wiki/w/Clambeast",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.611,
-            "y": 0.144,
+            "x": 0.61,
+            "y": 0.141,
             "zoom": 2
           },
           "required": 8,
@@ -3146,7 +3146,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.144,
-            "y": 0.731,
+            "y": 0.736,
             "zoom": 2
           },
           "required": 8,
@@ -3164,7 +3164,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.791,
-            "y": 0.127,
+            "y": 0.124,
             "zoom": 2
           },
           "required": 1,
@@ -3193,8 +3193,8 @@
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.579,
-            "y": 0.083,
+            "x": 0.578,
+            "y": 0.081,
             "zoom": 2
           },
           "required": 10,
@@ -3211,8 +3211,8 @@
           "link": "https://hollowknight.wiki/w/Groll",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.174,
-            "y": 0.292,
+            "x": 0.154,
+            "y": 0.29,
             "zoom": 2
           },
           "required": 25,
@@ -3229,8 +3229,8 @@
           "link": "https://hollowknight.wiki/w/Gust_Clam",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.744,
-            "y": 0.602,
+            "x": 0.746,
+            "y": 0.61,
             "zoom": 2
           },
           "required": 8,
@@ -3247,7 +3247,7 @@
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.1,
+            "x": 0.101,
             "y": 0.975,
             "zoom": 2
           },
@@ -3265,7 +3265,7 @@
           "link": "https://hollowknight.wiki/w/Heavy_Groll",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.197,
+            "x": 0.177,
             "y": 0.176,
             "zoom": 2
           },
@@ -3301,8 +3301,8 @@
           "link": "https://hollowknight.wiki/w/Kuttler",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.123,
-            "y": 0.334,
+            "x": 0.102,
+            "y": 0.331,
             "zoom": 2
           },
           "required": 10,
@@ -3319,8 +3319,8 @@
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.71,
-            "y": 0.173,
+            "x": 0.709,
+            "y": 0.17,
             "zoom": 2
           },
           "required": 40,
@@ -3338,7 +3338,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.702,
-            "y": 0.167,
+            "y": 0.164,
             "zoom": 2
           },
           "required": 4,
@@ -3356,7 +3356,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.094,
-            "y": 0.71,
+            "y": 0.716,
             "zoom": 2
           },
           "required": 1,
@@ -3386,7 +3386,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.14,
-            "y": 0.751,
+            "y": 0.756,
             "zoom": 2
           },
           "required": 8,
@@ -3403,8 +3403,8 @@
           "link": "https://hollowknight.wiki/w/Saltspore",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.172,
-            "y": 0.268,
+            "x": 0.152,
+            "y": 0.267,
             "zoom": 2
           },
           "required": 30,
@@ -3421,8 +3421,8 @@
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.352,
-            "y": 0.145,
+            "x": 0.35,
+            "y": 0.143,
             "zoom": 2
           },
           "required": 2,
@@ -3439,8 +3439,8 @@
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.332,
-            "y": 0.313,
+            "x": 0.331,
+            "y": 0.307,
             "zoom": 2
           },
           "required": 12,
@@ -3457,8 +3457,8 @@
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.18,
-            "y": 0.335,
+            "x": 0.16,
+            "y": 0.332,
             "zoom": 2
           },
           "required": 32,
@@ -3475,8 +3475,8 @@
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.18,
-            "y": 0.335,
+            "x": 0.16,
+            "y": 0.332,
             "zoom": 2
           },
           "required": 32,
@@ -3493,8 +3493,8 @@
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.793,
-            "y": 0.129,
+            "x": 0.792,
+            "y": 0.127,
             "zoom": 2
           },
           "required": 12,
@@ -3511,8 +3511,8 @@
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.18,
-            "y": 0.335,
+            "x": 0.16,
+            "y": 0.332,
             "zoom": 2
           },
           "required": 15,
@@ -3529,8 +3529,8 @@
           "link": "https://hollowknight.wiki/w/Squib",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.16,
-            "y": 0.255,
+            "x": 0.14,
+            "y": 0.253,
             "zoom": 2
           },
           "required": 12,
@@ -3548,7 +3548,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.113,
-            "y": 0.766,
+            "y": 0.77,
             "zoom": 2
           },
           "required": 6,
@@ -3566,7 +3566,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.064,
-            "y": 0.954,
+            "y": 0.955,
             "zoom": 2
           },
           "required": 8,

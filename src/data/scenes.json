@@ -8781,8 +8781,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.18,
-            "y": 0.335,
+            "x": 0.16,
+            "y": 0.332,
             "zoom": 2
           },
           "scene": "Bay_01",
@@ -8797,8 +8797,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.18,
-            "y": 0.335,
+            "x": 0.16,
+            "y": 0.332,
             "zoom": 2
           },
           "scene": "Bay_01_boss",
@@ -8812,8 +8812,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.195,
-            "y": 0.234,
+            "x": 0.175,
+            "y": 0.233,
             "zoom": 2
           },
           "scene": "Bay_02",
@@ -8828,8 +8828,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.12,
-            "y": 0.342,
+            "x": 0.1,
+            "y": 0.339,
             "zoom": 2
           },
           "scene": "Bay_03",
@@ -8843,8 +8843,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.064,
-            "y": 0.32,
+            "x": 0.043,
+            "y": 0.318,
             "zoom": 2
           },
           "scene": "Bay_04",
@@ -8858,8 +8858,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.218,
-            "y": 0.118,
+            "x": 0.199,
+            "y": 0.12,
             "zoom": 2
           },
           "scene": "Bay_05",
@@ -8874,7 +8874,7 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.142,
+            "x": 0.122,
             "y": 0.225,
             "zoom": 2
           },
@@ -8889,8 +8889,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.135,
-            "y": 0.357,
+            "x": 0.114,
+            "y": 0.354,
             "zoom": 2
           },
           "scene": "Bay_House",
@@ -8913,8 +8913,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.162,
-            "y": 0.363,
+            "x": 0.142,
+            "y": 0.359,
             "zoom": 2
           },
           "scene": "Bay_Shop",
@@ -8943,8 +8943,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.729,
-            "y": 0.546,
+            "x": 0.731,
+            "y": 0.555,
             "zoom": 2
           },
           "scene": "Bay_Island_Clam",
@@ -8964,8 +8964,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.88,
-            "y": 0.548,
+            "x": 0.882,
+            "y": 0.557,
             "zoom": 2
           },
           "scene": "Bay_Island_Pillars",
@@ -8979,8 +8979,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.446,
-            "y": 0.516,
+            "x": 0.447,
+            "y": 0.526,
             "zoom": 2
           },
           "scene": "Bay_Island_Tavern",
@@ -8994,8 +8994,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.447,
-            "y": 0.538,
+            "x": 0.448,
+            "y": 0.547,
             "zoom": 2
           },
           "scene": "Bay_Island_Tavern_Interior",
@@ -9010,7 +9010,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.1,
-            "y": 0.931,
+            "y": 0.932,
             "zoom": 2
           },
           "scene": "Bay_Island_Test",
@@ -9025,8 +9025,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.615,
-            "y": 0.523,
+            "x": 0.616,
+            "y": 0.533,
             "zoom": 2
           },
           "scene": "Bay_Island_Twins",
@@ -9083,8 +9083,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.272,
-            "y": 0.539,
+            "x": 0.273,
+            "y": 0.548,
             "zoom": 2
           },
           "scene": "Bay_Mansion",
@@ -9099,8 +9099,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.3,
-            "y": 0.622,
+            "x": 0.301,
+            "y": 0.629,
             "zoom": 2
           },
           "scene": "Bay_Mansion_Basement",
@@ -9114,8 +9114,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.248,
-            "y": 0.58,
+            "x": 0.249,
+            "y": 0.588,
             "zoom": 2
           },
           "scene": "Bay_Mansion_Interior",
@@ -9134,8 +9134,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.255,
-            "y": 0.566,
+            "x": 0.256,
+            "y": 0.574,
             "zoom": 2
           },
           "scene": "Bay_Mansion_Interior_top",
@@ -9159,8 +9159,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.288,
-            "y": 0.322,
+            "x": 0.286,
+            "y": 0.315,
             "zoom": 2
           },
           "scene": "Bay_Fort_01",
@@ -9174,8 +9174,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.288,
-            "y": 0.322,
+            "x": 0.286,
+            "y": 0.315,
             "zoom": 2
           },
           "scene": "Bay_Fort_01b",
@@ -9189,8 +9189,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.32,
-            "y": 0.29,
+            "x": 0.319,
+            "y": 0.284,
             "zoom": 2
           },
           "scene": "Bay_Fort_02",
@@ -9204,8 +9204,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.335,
-            "y": 0.275,
+            "x": 0.333,
+            "y": 0.27,
             "zoom": 2
           },
           "scene": "Bay_Fort_03",
@@ -9219,8 +9219,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.361,
-            "y": 0.24,
+            "x": 0.359,
+            "y": 0.235,
             "zoom": 2
           },
           "scene": "Bay_Fort_04",
@@ -9235,8 +9235,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.346,
-            "y": 0.219,
+            "x": 0.344,
+            "y": 0.215,
             "zoom": 2
           },
           "scene": "Bay_Fort_05",
@@ -9250,8 +9250,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.289,
-            "y": 0.227,
+            "x": 0.287,
+            "y": 0.222,
             "zoom": 2
           },
           "scene": "Bay_Fort_06",
@@ -9266,8 +9266,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.38,
-            "y": 0.322,
+            "x": 0.378,
+            "y": 0.315,
             "zoom": 2
           },
           "scene": "Bay_Fort_07",
@@ -9281,8 +9281,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.346,
-            "y": 0.128,
+            "x": 0.344,
+            "y": 0.126,
             "zoom": 2
           },
           "scene": "Bay_Fort_08",
@@ -9296,8 +9296,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.346,
-            "y": 0.128,
+            "x": 0.344,
+            "y": 0.126,
             "zoom": 2
           },
           "scene": "Bay_Fort_08b",
@@ -9311,8 +9311,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.36,
-            "y": 0.286,
+            "x": 0.358,
+            "y": 0.281,
             "zoom": 2
           },
           "scene": "Bay_Fort_09",
@@ -9326,8 +9326,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.4,
-            "y": 0.23,
+            "x": 0.399,
+            "y": 0.226,
             "zoom": 2
           },
           "scene": "Bay_Fort_10",
@@ -9342,8 +9342,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.361,
-            "y": 0.262,
+            "x": 0.359,
+            "y": 0.257,
             "zoom": 2
           },
           "scene": "Bay_Fort_11",
@@ -9357,8 +9357,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.323,
-            "y": 0.147,
+            "x": 0.321,
+            "y": 0.144,
             "zoom": 2
           },
           "scene": "Bay_Fort_12",
@@ -9372,8 +9372,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.36,
-            "y": 0.166,
+            "x": 0.358,
+            "y": 0.163,
             "zoom": 2
           },
           "scene": "Bay_Fort_13",
@@ -9387,8 +9387,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.369,
-            "y": 0.19,
+            "x": 0.367,
+            "y": 0.187,
             "zoom": 2
           },
           "scene": "Bay_Fort_14",
@@ -9402,8 +9402,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.328,
-            "y": 0.081,
+            "x": 0.327,
+            "y": 0.079,
             "zoom": 2
           },
           "scene": "Bay_Fort_15",
@@ -9417,8 +9417,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.377,
-            "y": 0.336,
+            "x": 0.375,
+            "y": 0.33,
             "zoom": 2
           },
           "scene": "Bay_Fort_Sub",
@@ -9438,8 +9438,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.561,
-            "y": 0.084,
+            "x": 0.559,
+            "y": 0.083,
             "zoom": 2
           },
           "scene": "Bay_Cave_01",
@@ -9453,8 +9453,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.693,
-            "y": 0.166,
+            "x": 0.692,
+            "y": 0.162,
             "zoom": 2
           },
           "scene": "Bay_Cave_02",
@@ -9468,8 +9468,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.528,
-            "y": 0.218,
+            "x": 0.526,
+            "y": 0.214,
             "zoom": 2
           },
           "scene": "Bay_Cave_03",
@@ -9483,8 +9483,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.62,
-            "y": 0.196,
+            "x": 0.619,
+            "y": 0.192,
             "zoom": 2
           },
           "scene": "Bay_Cave_04",
@@ -9498,8 +9498,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.615,
-            "y": 0.156,
+            "x": 0.614,
+            "y": 0.153,
             "zoom": 2
           },
           "scene": "Bay_Cave_05",
@@ -9519,8 +9519,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.572,
-            "y": 0.173,
+            "x": 0.571,
+            "y": 0.17,
             "zoom": 2
           },
           "scene": "Bay_Cave_06",
@@ -9534,8 +9534,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.697,
-            "y": 0.242,
+            "x": 0.696,
+            "y": 0.237,
             "zoom": 2
           },
           "scene": "Bay_Cave_07",
@@ -9549,8 +9549,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.469,
-            "y": 0.224,
+            "x": 0.468,
+            "y": 0.22,
             "zoom": 2
           },
           "scene": "Bay_Cave_08",
@@ -9564,8 +9564,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.589,
-            "y": 0.107,
+            "x": 0.588,
+            "y": 0.105,
             "zoom": 2
           },
           "scene": "Bay_Cave_09",
@@ -9579,8 +9579,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.632,
-            "y": 0.326,
+            "x": 0.631,
+            "y": 0.32,
             "zoom": 2
           },
           "scene": "Bay_Cave_10",
@@ -9594,8 +9594,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.763,
-            "y": 0.141,
+            "x": 0.762,
+            "y": 0.139,
             "zoom": 2
           },
           "scene": "Bay_Cave_11",
@@ -9610,8 +9610,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.663,
-            "y": 0.252,
+            "x": 0.662,
+            "y": 0.247,
             "zoom": 2
           },
           "scene": "Bay_Cave_12",
@@ -9626,8 +9626,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.597,
-            "y": 0.208,
+            "x": 0.596,
+            "y": 0.204,
             "zoom": 2
           },
           "scene": "Bay_Cave_Sub",
@@ -9648,7 +9648,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.909,
-            "y": 0.128,
+            "y": 0.126,
             "zoom": 2
           },
           "scene": "Bay_Ship_01",
@@ -9668,7 +9668,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.878,
-            "y": 0.132,
+            "y": 0.129,
             "zoom": 2
           },
           "scene": "Bay_Ship_02",
@@ -9689,8 +9689,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.86,
-            "y": 0.128,
+            "x": 0.859,
+            "y": 0.126,
             "zoom": 2
           },
           "scene": "Bay_Ship_03",
@@ -9704,8 +9704,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.901,
-            "y": 0.137,
+            "x": 0.9,
+            "y": 0.134,
             "zoom": 2
           },
           "scene": "Bay_Ship_04",
@@ -9721,7 +9721,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.916,
-            "y": 0.133,
+            "y": 0.131,
             "zoom": 2
           },
           "scene": "Bay_Ship_05",
@@ -9741,7 +9741,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.903,
-            "y": 0.132,
+            "y": 0.129,
             "zoom": 2
           },
           "scene": "Bay_Ship_06",
@@ -9755,8 +9755,8 @@
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
-            "x": 0.868,
-            "y": 0.138,
+            "x": 0.867,
+            "y": 0.135,
             "zoom": 2
           },
           "scene": "Bay_Ship_07",
@@ -9772,7 +9772,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.864,
-            "y": 0.147,
+            "y": 0.144,
             "zoom": 2
           },
           "scene": "Bay_Ship_08",
@@ -9796,7 +9796,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.949,
-            "y": 0.104,
+            "y": 0.102,
             "zoom": 2
           },
           "scene": "Bay_Ship_09",
@@ -9826,7 +9826,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.122,
-            "y": 0.643,
+            "y": 0.65,
             "zoom": 2
           },
           "scene": "Bay_Island",
@@ -9849,7 +9849,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.094,
-            "y": 0.71,
+            "y": 0.716,
             "zoom": 2
           },
           "scene": "Bay_Island_Basement",
@@ -9864,7 +9864,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.076,
-            "y": 0.776,
+            "y": 0.78,
             "zoom": 2
           },
           "scene": "Bay_Island_Basement_03",
@@ -9880,7 +9880,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.094,
-            "y": 0.71,
+            "y": 0.716,
             "zoom": 2
           },
           "scene": "Bay_Island_Basement_boss",
@@ -9895,7 +9895,7 @@
           "mapViewer": {
             "src": "assets/ui/sea_of_sorrow_map.png",
             "x": 0.137,
-            "y": 0.523,
+            "y": 0.532,
             "zoom": 2
           },
           "scene": "Bay_Island_Lab",
