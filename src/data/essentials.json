@@ -130,6 +130,17 @@
           "type": "sceneBool"
         },
         {
+          "act": 2,
+          "description": "Purchased from a shop in Pharloom Bay.",
+          "flag": "PurchasedBaySimpleKey",
+          "icon": "icons/Simple_Key.png",
+          "id": "key-simple-5",
+          "label": "Simple Key #5",
+          "link": "https://hollowknight.wiki/w/Simple_Key_(Silksong)",
+          "mapCategory": "keys",
+          "type": "key"
+        },
+        {
           "act": 3,
           "description": "Found and used in the Deep Docks.",
           "flag": "BallowGivenKey",
@@ -637,6 +648,17 @@
           "scene": "Bone_East_25",
           "showOnMap": true,
           "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Purchased from a shop in Pharloom Bay.",
+          "flag": "PurchasedBayMemoryLocket",
+          "icon": "icons/Memory_Locket.png",
+          "id": "memory-locket-21",
+          "label": "Memory Locket 21",
+          "link": "https://hollowknight.wiki/w/Memory_Locket",
+          "mapCategory": "memory-lockets",
+          "type": "flag"
         }
       ],
       "label": "Memory Lockets"
