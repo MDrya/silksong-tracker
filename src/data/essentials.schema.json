@@ -21,7 +21,17 @@
                 },
                 {
                   "else": {
-                    "required": ["flag"]
+                    "else": {
+                      "required": ["flag"]
+                    },
+                    "if": {
+                      "properties": {
+                        "type": { "const": "anyOf" }
+                      }
+                    },
+                    "then": {
+                      "required": ["anyOf"]
+                    }
                   },
                   "if": {
                     "properties": {
@@ -40,6 +50,36 @@
                 "act": {
                   "enum": [1, 2, 3],
                   "type": "integer"
+                },
+                "anyOf": {
+                  "items": {
+                    "properties": {
+                      "flag": {
+                        "type": "string"
+                      },
+                      "required": {
+                        "minimum": 0,
+                        "type": "integer"
+                      },
+                      "scene": {
+                        "type": "string"
+                      },
+                      "type": {
+                        "enum": [
+                          "flag",
+                          "flagInt",
+                          "level",
+                          "sceneBool",
+                          "sceneVisited"
+                        ],
+                        "type": "string"
+                      }
+                    },
+                    "required": ["type"],
+                    "type": "object"
+                  },
+                  "minItems": 1,
+                  "type": "array"
                 },
                 "category": {
                   "description": "Category grouping for items",
@@ -113,6 +153,7 @@
                 },
                 "type": {
                   "enum": [
+                    "anyOf",
                     "flag",
                     "flagInt",
                     "key",
