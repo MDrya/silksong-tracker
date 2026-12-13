@@ -131,7 +131,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from a shop in Pharloom Bay.",
+          "description": "Sold in the Pharloom Bay shop for 660 Rosaries.",
           "flag": "PurchasedBaySimpleKey",
           "icon": "icons/Simple_Key.png",
           "id": "key-simple-5",
@@ -264,6 +264,40 @@
             "zoom": 2.0
           },
           "showOnMap": true,
+          "type": "key"
+        },
+        {
+          "act": 2,
+          "description": "Found in the laboratory on Gamorga (Bay_Island_Lab).",
+          "flag": "Collectable Item Pickup",
+          "icon": "icons/Researcher's_Key.png",
+          "id": "key-researcher",
+          "label": "Researcher's Key",
+          "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
+          "mapCategory": "keys",
+          "scene": "Bay_Island_Lab",
+          "type": "sceneBool"
+        },
+        {
+          "act": 2,
+          "description": "Opens the cells of Scourer's Fort.",
+          "flag": "collectedFortCellKey",
+          "icon": "icons/Brig_Key.png",
+          "id": "key-brig",
+          "label": "Brig Key",
+          "link": "https://hollowknight.wiki/w/Brig_Key",
+          "mapCategory": "keys",
+          "type": "key"
+        },
+        {
+          "act": 2,
+          "description": "Given by the attendant of Saltbreak Manor. Opens the master bedchamber.",
+          "flag": "BayMansionAttendantGaveKey",
+          "icon": "icons/Bedchamber_Key.png",
+          "id": "key-bedchamber",
+          "label": "Bedchamber Key",
+          "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
+          "mapCategory": "keys",
           "type": "key"
         }
       ],
@@ -651,7 +685,7 @@
         },
         {
           "act": 2,
-          "description": "Purchased from a shop in Pharloom Bay.",
+          "description": "Sold in the Pharloom Bay shop for 320 Rosaries.",
           "flag": "PurchasedBayMemoryLocket",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-21",
@@ -659,6 +693,39 @@
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
           "type": "flag"
+        },
+        {
+          "act": 2,
+          "anyOf": [
+            {
+              "flag": "BayFortMemoryLocket",
+              "scene": "Bay_Fort_Sub",
+              "type": "sceneBool"
+            },
+            {
+              "flag": "BayFortMemoryLocket",
+              "scene": "Bay_Fort_07",
+              "type": "sceneBool"
+            }
+          ],
+          "description": "Scourer's Fort (Bay_Fort_Sub). After the armada departs it moves to Bay_Fort_07 if not taken yet.",
+          "icon": "icons/Memory_Locket.png",
+          "id": "memory-locket-22",
+          "label": "Memory Locket 22",
+          "link": "https://hollowknight.wiki/w/Memory_Locket",
+          "mapCategory": "memory-lockets",
+          "type": "anyOf"
+        },
+        {
+          "act": 2,
+          "description": "Reward for the Reeler's Rite wish from the attendant of Saltbreak Manor.",
+          "flag": "Bay Linecaster",
+          "icon": "icons/Memory_Locket.png",
+          "id": "memory-locket-23",
+          "label": "Memory Locket 23",
+          "link": "https://hollowknight.wiki/w/Memory_Locket",
+          "mapCategory": "memory-lockets",
+          "type": "quest"
         }
       ],
       "label": "Memory Lockets"
@@ -1466,6 +1533,32 @@
         }
       ],
       "label": "Fleas"
+    },
+    {
+      "description": "Lure upgrades for the Linecaster, added in the Sea of Sorrow update.",
+      "items": [
+        {
+          "act": 2,
+          "description": "Linecaster lure upgrade for casting into lava.",
+          "flag": "hasLavaLure",
+          "icon": "icons/Lava_Lure.png",
+          "id": "lure-lava",
+          "label": "Lava Lure",
+          "link": "https://hollowknight.wiki/w/Linecaster",
+          "type": "flag"
+        },
+        {
+          "act": 2,
+          "description": "Linecaster lure upgrade found in Saltbreak Manor.",
+          "flag": "HasLocketLure",
+          "icon": "icons/Lifeblood_Lure.png",
+          "id": "lure-lifeblood",
+          "label": "Lifeblood Lure",
+          "link": "https://hollowknight.wiki/w/Linecaster",
+          "type": "flag"
+        }
+      ],
+      "label": "Linecaster Lures"
     }
   ]
 }
