@@ -54,6 +54,24 @@
                   "description": "Map location or URL",
                   "type": "string"
                 },
+                "mapViewer": {
+                  "properties": {
+                    "src": {
+                      "type": "string"
+                    },
+                    "x": {
+                      "type": "number"
+                    },
+                    "y": {
+                      "type": "number"
+                    },
+                    "zoom": {
+                      "type": "number"
+                    }
+                  },
+                  "required": ["src", "x", "y"],
+                  "type": "object"
+                },
                 "missable": {
                   "description": "Whether this entry can be permanently missed",
                   "type": "boolean"
