@@ -81,6 +81,17 @@
           "type": "relic"
         },
         {
+          "act": 2,
+          "description": "Found in the basement of Saltbreak Manor.",
+          "flag": "Seal Chit Bay Mansion Basement",
+          "icon": "completion/Choral_Commandment.png",
+          "id": "choral-commandment-5",
+          "label": "Choral Commandment 5",
+          "link": "https://hollowknight.wiki/w/Choral_Commandment",
+          "mapCategory": "relics",
+          "type": "relic"
+        },
+        {
           "act": 1,
           "description": "In a secret room above Bone Bottom. Easiest to reach with Drifter's Cloak and floating down from above.",
           "flag": "Weaver Totem Bonetown_upper_room",
@@ -211,6 +222,17 @@
           },
           "scene": "Wisp_Top",
           "showOnMap": true,
+          "type": "relic"
+        },
+        {
+          "act": 2,
+          "description": "Found in Scourer's Fort.",
+          "flag": "Bone Record Bay Fort",
+          "icon": "completion/Bone_Scroll.png",
+          "id": "bone-scroll-5",
+          "label": "Bone Scroll 5",
+          "link": "https://hollowknight.wiki/w/Bone_Scroll",
+          "mapCategory": "relics",
           "type": "relic"
         },
         {
@@ -386,6 +408,17 @@
           },
           "scene": "Ward",
           "showOnMap": true,
+          "type": "relic"
+        },
+        {
+          "act": 2,
+          "description": "Found in the Drowned Depths.",
+          "flag": "Psalm Cylinder Bay Kelp Caves",
+          "icon": "completion/Psalm_Cylinder_Drowned_Depths.png",
+          "id": "psalm-cylinder-drowned-depths",
+          "label": "Psalm Cylinder - Drowned Depths",
+          "link": "https://hollowknight.wiki/w/Psalm_Cylinder",
+          "mapCategory": "cylinder",
           "type": "relic"
         },
         {
