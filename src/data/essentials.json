@@ -131,13 +131,20 @@
         },
         {
           "act": 2,
-          "description": "Sold in the Pharloom Bay shop for 660 Rosaries.",
+          "description": "Sold by Squill in the Pharloom Bay shop (Bay_Shop) for 660 Rosaries.",
           "flag": "PurchasedBaySimpleKey",
           "icon": "icons/Simple_Key.png",
           "id": "key-simple-5",
           "label": "Simple Key #5",
           "link": "https://hollowknight.wiki/w/Simple_Key_(Silksong)",
           "mapCategory": "keys",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.201,
+            "y": 0.288,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "key"
         },
         {
@@ -268,36 +275,57 @@
         },
         {
           "act": 2,
-          "description": "Found in the laboratory on Gamorga (Bay_Island_Lab).",
+          "description": "Found in the laboratory on Gamorga (Bay_Island_Lab), at the bottom of the room.",
           "flag": "Collectable Item Pickup",
           "icon": "icons/Researcher's_Key.png",
           "id": "key-researcher",
           "label": "Researcher's Key",
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapCategory": "keys",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.857,
+            "y": 0.392,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Lab",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Opens the cells of Scourer's Fort.",
+          "description": "Found on Sharpshoal Reef (Bay_Island_Test), in the lower right of the room. Opens the cells of Scourer's Fort.",
           "flag": "collectedFortCellKey",
           "icon": "icons/Brig_Key.png",
           "id": "key-brig",
           "label": "Brig Key",
           "link": "https://hollowknight.wiki/w/Brig_Key",
           "mapCategory": "keys",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.299,
+            "y": 0.975,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "key"
         },
         {
           "act": 2,
-          "description": "Given by the attendant of Saltbreak Manor. Opens the master bedchamber.",
+          "description": "Given by Saltservant Scratch, inside Saltbreak Manor (Bay_Mansion_Interior), in the upper right of the room. Opens the master bedchamber of the manor.",
           "flag": "BayMansionAttendantGaveKey",
           "icon": "icons/Bedchamber_Key.png",
           "id": "key-bedchamber",
           "label": "Bedchamber Key",
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
           "mapCategory": "keys",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.217,
+            "y": 0.774,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "key"
         }
       ],
@@ -685,13 +713,20 @@
         },
         {
           "act": 2,
-          "description": "Sold in the Pharloom Bay shop for 320 Rosaries.",
+          "description": "Sold by Squill in the Pharloom Bay shop (Bay_Shop) for 320 Rosaries.",
           "flag": "PurchasedBayMemoryLocket",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-21",
           "label": "Memory Locket 21",
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.201,
+            "y": 0.288,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "flag"
         },
         {
@@ -708,23 +743,37 @@
               "type": "sceneBool"
             }
           ],
-          "description": "Scourer's Fort (Bay_Fort_Sub). After the armada departs it moves to Bay_Fort_07 if not taken yet.",
+          "description": "Found in Scourer's Fort (Bay_Fort_Sub), on the left side of the room. After the armada leaves the fort it moves to Bay_Fort_07 if you have not taken it.",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-22",
           "label": "Memory Locket 22",
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.466,
+            "y": 0.284,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "anyOf"
         },
         {
           "act": 2,
-          "description": "Reward for the Reeler's Rite wish from the attendant of Saltbreak Manor.",
+          "description": "Reward for the Reeler's Rite wish from Saltservant Scratch, inside Saltbreak Manor (Bay_Mansion_Interior), in the upper right of the room.",
           "flag": "Bay Linecaster",
           "icon": "icons/Memory_Locket.png",
           "id": "memory-locket-23",
           "label": "Memory Locket 23",
           "link": "https://hollowknight.wiki/w/Memory_Locket",
           "mapCategory": "memory-lockets",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.217,
+            "y": 0.774,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "quest"
         }
       ],
@@ -1539,22 +1588,38 @@
       "items": [
         {
           "act": 2,
-          "description": "Linecaster lure upgrade for casting into lava.",
+          "description": "Given by Saltservant Scratch, inside Saltbreak Manor (Bay_Mansion_Interior), in the upper right of the room. Lets the Linecaster cast into lava.",
           "flag": "hasLavaLure",
           "icon": "icons/Lava_Lure.png",
           "id": "lure-lava",
           "label": "Lava Lure",
           "link": "https://hollowknight.wiki/w/Linecaster",
+          "mapCategory": "lures",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.217,
+            "y": 0.774,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "flag"
         },
         {
           "act": 2,
-          "description": "Linecaster lure upgrade found in Saltbreak Manor.",
+          "description": "Found inside Saltbreak Manor (Bay_Mansion_Interior_top), in the upper right of the room.",
           "flag": "HasLocketLure",
           "icon": "icons/Lifeblood_Lure.png",
           "id": "lure-lifeblood",
           "label": "Lifeblood Lure",
           "link": "https://hollowknight.wiki/w/Linecaster",
+          "mapCategory": "lures",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.235,
+            "y": 0.75,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "flag"
         }
       ],

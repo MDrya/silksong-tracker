@@ -82,13 +82,20 @@
         },
         {
           "act": 2,
-          "description": "Found in the basement of Saltbreak Manor.",
+          "description": "Found in the basement of Saltbreak Manor (Bay_Mansion_Basement), in the lower right of the room.",
           "flag": "Seal Chit Bay Mansion Basement",
           "icon": "completion/Choral_Commandment.png",
           "id": "choral-commandment-5",
           "label": "Choral Commandment 5",
           "link": "https://hollowknight.wiki/w/Choral_Commandment",
           "mapCategory": "relics",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.239,
+            "y": 0.82,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "relic"
         },
         {
@@ -226,13 +233,20 @@
         },
         {
           "act": 2,
-          "description": "Found in Scourer's Fort.",
+          "description": "Found in Scourer's Fort (Bay_Fort_07), in the upper left of the room.",
           "flag": "Bone Record Bay Fort",
           "icon": "completion/Bone_Scroll.png",
           "id": "bone-scroll-5",
           "label": "Bone Scroll 5",
           "link": "https://hollowknight.wiki/w/Bone_Scroll",
           "mapCategory": "relics",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.438,
+            "y": 0.262,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "relic"
         },
         {
@@ -412,13 +426,20 @@
         },
         {
           "act": 2,
-          "description": "Found in the Drowned Depths.",
+          "description": "Snagged in the Drowned Depths (Bay_Cave_07), in the upper left of the room.",
           "flag": "Psalm Cylinder Bay Kelp Caves",
           "icon": "completion/Psalm_Cylinder_Drowned_Depths.png",
           "id": "psalm-cylinder-drowned-depths",
           "label": "Psalm Cylinder - Drowned Depths",
           "link": "https://hollowknight.wiki/w/Psalm_Cylinder",
           "mapCategory": "cylinder",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.319,
+            "y": 0.482,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "relic"
         },
         {
@@ -878,27 +899,39 @@
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow material, recorded in the Materium once collected.",
+          "description": "Recorded once you pick up a Groll Egg. Six of them sit on the cliffs of Pharloom Bay (Bay_02).",
           "flag": "Bay Gull Egg",
           "icon": "completion/Groll_Egg.png",
           "id": "materium-groll-egg",
           "label": "Groll Egg",
           "link": "https://hollowknight.wiki/w/Materium",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.197,
+            "y": 0.156,
+            "zoom": 2
+          },
           "type": "materium"
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow material, recorded in the Materium once collected.",
+          "description": "Recorded once you pick up a pearl rosary, for example from the large pearl clams in Clambite Cove.",
           "flag": "Rosary Pearl",
           "icon": "completion/Pearl.png",
           "id": "materium-pearl",
           "label": "Pearl",
           "link": "https://hollowknight.wiki/w/Materium",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.715,
+            "y": 0.746,
+            "zoom": 2
+          },
           "type": "materium"
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow material, recorded in the Materium once collected.",
+          "description": "Recorded through the Salt Satchel and Saltpillo tools, which are both made with Undersea salt.",
           "flag": "Salt",
           "icon": "completion/Salt.png",
           "id": "materium-salt",
@@ -908,12 +941,18 @@
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow material, recorded in the Materium once collected.",
+          "description": "Dropped by Abersham the Insatiable. It lies in The Pillars (Bay_Island_Pillars), in the upper left of the room.",
           "flag": "Groll Plume",
           "icon": "completion/Groll_Plume.png",
           "id": "materium-groll-plume",
           "label": "Groll Plume",
           "link": "https://hollowknight.wiki/w/Materium",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.821,
+            "y": 0.71,
+            "zoom": 2
+          },
           "type": "materium"
         }
       ],
@@ -1130,13 +1169,20 @@
         },
         {
           "act": 2,
-          "description": "Given by the attendant of Saltbreak Manor.",
+          "description": "Given by Saltservant Scratch, inside Saltbreak Manor (Bay_Mansion_Interior), in the upper right of the room, for catching reelbugs.",
           "flag": "Reelbug Memento",
           "icon": "completion/Memento_Reeler.png",
           "id": "memento-reeler",
           "label": "Reeler's Memento",
           "link": "https://hollowknight.wiki/w/Reeler's_Memento",
           "mapCategory": "memento",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.217,
+            "y": 0.774,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "relic"
         }
       ],
@@ -1905,7 +1951,7 @@
         },
         {
           "act": 2,
-          "description": "Sold by Shakra in Pharloom Bay for 80 Rosaries.",
+          "description": "Sold by Shakra for 80 Rosaries.",
           "flag": "HasBayTownMap",
           "icon": "completion/Pharloom_Bay_Map.png",
           "id": "map-pharloom-bay",
@@ -1915,7 +1961,7 @@
         },
         {
           "act": 2,
-          "description": "Sold by Shakra in Pharloom Bay for 120 Rosaries.",
+          "description": "Sold by Shakra for 120 Rosaries.",
           "flag": "HasBaySeaMap",
           "icon": "completion/Island_Maps.png",
           "id": "map-island",
@@ -1925,42 +1971,66 @@
         },
         {
           "act": 2,
-          "description": "Found in Scourer's Fort.",
+          "description": "Hanging map in Scourer's Fort (Bay_Fort_11), on the left side of the room. Inspect it.",
           "flag": "HasBayFortMap",
           "icon": "completion/Scourer's_Fort_Map.png",
           "id": "map-scourers-fort",
           "label": "Scourer's Fort Map",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.423,
+            "y": 0.222,
+            "zoom": 2
+          },
           "type": "flag"
         },
         {
           "act": 2,
-          "description": "Found in the Drowned Depths.",
+          "description": "Map in the Drowned Depths (Bay_Cave_08), on the left side of the room. Inspect it.",
           "flag": "HasBayKelpForestMap",
           "icon": "completion/Drowned_Depths_Map.png",
           "id": "map-drowned-depths",
           "label": "Drowned Depths Map",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.031,
+            "y": 0.486,
+            "zoom": 2
+          },
           "type": "flag"
         },
         {
           "act": 2,
-          "description": "Found aboard the Dauntilus.",
+          "description": "Map aboard the Dauntilus (Bay_Ship_01, Bay_Ship_06 or Bay_Ship_08). Inspect one of them.",
           "flag": "HasBayGalleonMap",
           "icon": "completion/Dauntilus_Map.png",
           "id": "map-dauntilus",
           "label": "Dauntilus Map",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.623,
+            "y": 0.373,
+            "zoom": 2
+          },
           "type": "flag"
         },
         {
           "act": 2,
-          "description": "Found on Gamorga.",
+          "description": "Map in the laboratory on Gamorga (Bay_Island_Lab), at the top of the room. Inspect it.",
           "flag": "HasBlueIslandMap",
           "icon": "completion/Gamorga_Map.png",
           "id": "map-gamorga",
           "label": "Gamorga Map",
           "link": "https://hollowknight.wiki/w/Map_and_Quill_(Silksong)#Maps",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.857,
+            "y": 0.392,
+            "zoom": 2
+          },
           "type": "flag"
         }
       ],
@@ -3003,19 +3073,26 @@
         },
         {
           "act": 2,
-          "description": "Wave arena in the Undersea (Bay_Island_Test). The exits close until every wave is cleared.",
+          "description": "Wave arena in Sharpshoal Reef (Bay_Island_Test), in the lower left of the room. The exits close until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "quest/Hunt_Wishes.png",
           "id": "arena-bay-island-test-battle-scene",
           "label": "Arena: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "arenas",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.221,
+            "y": 0.938,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Test",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wave arena in the Undersea (Bay_Raft). The exits close until every wave is cleared.",
+          "description": "Wave arena in Reelers' Raft (Bay_Raft), in the lower left of the room. The exits close until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "quest/Hunt_Wishes.png",
           "id": "arena-bay-raft-battle-scene",
@@ -3027,62 +3104,97 @@
         },
         {
           "act": 2,
-          "description": "Wave arena in Scourer's Fort (Bay_Fort_04). The exits close until every wave is cleared.",
+          "description": "Wave arena in Scourer's Fort (Bay_Fort_04), in the lower left of the room. The exits close until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "quest/Hunt_Wishes.png",
           "id": "arena-bay-fort-04-battle-scene",
           "label": "Arena: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "arenas",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.446,
+            "y": 0.205,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_04",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wave arena in Scourer's Fort (Bay_Fort_08). The exits close until every wave is cleared.",
+          "description": "Wave arena in Scourer's Fort (Bay_Fort_08), in the lower left of the room. The exits close until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "quest/Hunt_Wishes.png",
           "id": "arena-bay-fort-08-battle-scene",
           "label": "Arena: Scourer's Fort #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "arenas",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.428,
+            "y": 0.113,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wave arena in the Drowned Depths (Bay_Cave_11). The exits close until every wave is cleared.",
+          "description": "Wave arena in the Drowned Depths (Bay_Cave_11), in the lower left of the room. The exits close until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "quest/Hunt_Wishes.png",
           "id": "arena-bay-cave-11-battle-scene",
           "label": "Arena: Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "arenas",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.411,
+            "y": 0.417,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_11",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wave arena in the Dauntilus (Bay_Ship_06). The exits close until every wave is cleared.",
+          "description": "Wave arena in the Dauntilus (Bay_Ship_06), in the lower left of the room. The exits close until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "quest/Hunt_Wishes.png",
           "id": "arena-bay-ship-06-battle-scene",
           "label": "Arena: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "arenas",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.587,
+            "y": 0.408,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_06",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wave arena in the Dauntilus (Bay_Ship_08). The exits close until every wave is cleared.",
+          "description": "Wave arena in the Dauntilus (Bay_Ship_08), in the lower left of the room. The exits close until every wave is cleared.",
           "flag": "Battle Scene",
           "icon": "quest/Hunt_Wishes.png",
           "id": "arena-bay-ship-08-battle-scene",
           "label": "Arena: The Dauntilus #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "arenas",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.539,
+            "y": 0.42,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -4271,40 +4383,61 @@
         },
         {
           "act": 2,
-          "description": "Bench in Pharloom Bay (Bay_01).",
+          "description": "Bench in Pharloom Bay (Bay_01), at the bottom of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-01-1",
           "label": "Bench: Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.202,
+            "y": 0.289,
+            "zoom": 2
+          },
           "scene": "Bay_01",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in Pharloom Bay (Bay_House).",
+          "description": "Bench in Pharloom Bay (Bay_House), at the bottom of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-house-1",
           "label": "Bench: Pharloom Bay #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.167,
+            "y": 0.283,
+            "zoom": 2
+          },
           "scene": "Bay_House",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in the Undersea (Bay_Island_Tavern_Interior).",
+          "description": "Bench in inside the Salty Shell tavern (Bay_Island_Tavern_Interior), at the bottom of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-island-tavern-interior-1",
           "label": "Bench: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.431,
+            "y": 0.739,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Tavern_Interior",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in the Undersea (Bay_Submersible).",
+          "description": "Bench in the Seaswimmer (Bay_Submersible), at the bottom of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-submersible-1",
           "label": "Bench: Undersea #2",
@@ -4315,112 +4448,182 @@
         },
         {
           "act": 2,
-          "description": "Bench in Saltbreak Manor (Bay_Mansion_Interior_top).",
+          "description": "Bench in inside Saltbreak Manor (Bay_Mansion_Interior_top), on the right side of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-mansion-interior-top-1",
           "label": "Bench: Saltbreak Manor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.217,
+            "y": 0.76,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion_Interior_top",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in Scourer's Fort (Bay_Fort_01b).",
+          "description": "Bench in Scourer's Fort (Bay_Fort_01b), at the bottom of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-fort-01b-1",
           "label": "Bench: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.356,
+            "y": 0.272,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_01b",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in Scourer's Fort (Bay_Fort_12).",
+          "description": "Bench in Scourer's Fort (Bay_Fort_12), at the bottom of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-fort-12-1",
           "label": "Bench: Scourer's Fort #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.402,
+            "y": 0.159,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_12",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in Scourer's Fort (Bay_Fort_14).",
+          "description": "Bench in Scourer's Fort (Bay_Fort_14), at the bottom of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-fort-14-1",
           "label": "Bench: Scourer's Fort #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.46,
+            "y": 0.168,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_14",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in the Drowned Depths (Bay_Cave_07).",
+          "description": "Bench in the Drowned Depths (Bay_Cave_07), in the upper right of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-cave-07-1",
           "label": "Bench: Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.344,
+            "y": 0.492,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_07",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in the Drowned Depths (Bay_Cave_11).",
+          "description": "Bench in the Drowned Depths (Bay_Cave_11), at the bottom of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-cave-11-1",
           "label": "Bench: Drowned Depths #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.403,
+            "y": 0.43,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_11",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in the Drowned Depths (Bay_Cave_Sub).",
+          "description": "Bench in the Drowned Depths (Bay_Cave_Sub), in the middle of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-cave-sub-1",
           "label": "Bench: Drowned Depths #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.199,
+            "y": 0.474,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_Sub",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in the Dauntilus (Bay_Ship_01).",
+          "description": "Bench in the Dauntilus (Bay_Ship_01), in the upper right of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-ship-01-1",
           "label": "Bench: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.676,
+            "y": 0.371,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_01",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in the Dauntilus (Bay_Ship_09).",
+          "description": "Bench in the Dauntilus (Bay_Ship_09), at the bottom of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-ship-09-1",
           "label": "Bench: The Dauntilus #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.642,
+            "y": 0.389,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_09",
+          "showOnMap": true,
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Bench in Gamorga (Bay_Island_Basement).",
+          "description": "Bench in the caves beneath Gamorga (Bay_Island_Basement), on the right side of the room.",
           "icon": "completion/Bench.png",
           "id": "bench-bay-island-basement-1",
           "label": "Bench: Gamorga #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "benches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.868,
+            "y": 0.549,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Basement",
+          "showOnMap": true,
           "type": "sceneVisited"
         }
       ],
@@ -4849,50 +5052,78 @@
         },
         {
           "act": 2,
-          "description": "Rosary Necklace in Pharloom Bay (Bay_02).",
+          "description": "Rosary Necklace in Pharloom Bay (Bay_02), in the lower left of the room.",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-bay-02-collectable-item-pickup",
           "label": "Rosary Necklace: Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-items",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.2,
+            "y": 0.211,
+            "zoom": 2
+          },
           "scene": "Bay_02",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Pale Rosary Necklace in Saltbreak Manor (Bay_Mansion).",
+          "description": "Pale Rosary Necklace in Saltbreak Manor (Bay_Mansion), in the middle of the room.",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-bay-mansion-collectable-item-pickup",
           "label": "Pale Rosary Necklace: Saltbreak Manor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-items",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.214,
+            "y": 0.729,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Pearl Cluster in the Drowned Depths (Bay_Cave_05).",
+          "description": "Pearl Cluster in the Drowned Depths (Bay_Cave_05), in the upper left of the room.",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Pearl_Rosaries_large.png",
           "id": "rosary-item-bay-cave-05-collectable-item-pickup",
           "label": "Pearl Cluster: Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-items",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.206,
+            "y": 0.414,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Rosary String in Gamorga (Bay_Island).",
+          "description": "Rosary String in Gamorga (Bay_Island), at the bottom of the room.",
           "flag": "Collectable Item Pickup",
           "icon": "completion/Rosary_Necklace.png",
           "id": "rosary-item-bay-island-collectable-item-pickup",
           "label": "Rosary String: Gamorga #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-items",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.823,
+            "y": 0.582,
+            "zoom": 2
+          },
           "scene": "Bay_Island",
+          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -7783,158 +8014,242 @@
         },
         {
           "act": 2,
-          "description": "Barnacle net holding rosaries in Pharloom Bay (Bay_01). Break it to release them.",
+          "description": "Barnacle net holding rosaries in Pharloom Bay (Bay_01), on the left side of the room. Break it to release them.",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-01-barnacle-shell-net-break-small-rosary-variant",
           "label": "Barnacle Rosary Net: Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.189,
+            "y": 0.262,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_01",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Barnacle net holding rosaries in Pharloom Bay (Bay_01). Break it to release them.",
+          "description": "Barnacle net holding rosaries in Pharloom Bay (Bay_01), in the middle of the room. Break it to release them.",
           "flag": "barnacle_shell_net_break Small Rosary Variant (1)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-01-barnacle-shell-net-break-small-rosary-variant-1",
           "label": "Barnacle Rosary Net: Pharloom Bay #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.222,
+            "y": 0.256,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_01",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Barnacle net holding rosaries in Pharloom Bay (Bay_01). Break it to release them.",
+          "description": "Barnacle net holding rosaries in Pharloom Bay (Bay_01), in the middle of the room. Break it to release them.",
           "flag": "barnacle_shell_net_break Small Rosary Variant (2)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-01-barnacle-shell-net-break-small-rosary-variant-2",
           "label": "Barnacle Rosary Net: Pharloom Bay #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.223,
+            "y": 0.257,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_01",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
+          "description": "Hanging rosary string in Pharloom Bay (Bay_02), in the lower left of the room. Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-02-ant-rosary-string",
           "label": "Hanging Rosary String: Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.218,
+            "y": 0.213,
+            "zoom": 2
+          },
           "required": 0,
           "scene": "Bay_02",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
+          "description": "Hanging rosary string in Pharloom Bay (Bay_02), in the lower left of the room. Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string (1)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-02-ant-rosary-string-1",
           "label": "Hanging Rosary String: Pharloom Bay #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.219,
+            "y": 0.213,
+            "zoom": 2
+          },
           "required": 0,
           "scene": "Bay_02",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
+          "description": "Hanging rosary string in Pharloom Bay (Bay_02), in the upper left of the room. Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string (2)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-02-ant-rosary-string-2",
           "label": "Hanging Rosary String: Pharloom Bay #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.214,
+            "y": 0.162,
+            "zoom": 2
+          },
           "required": 0,
           "scene": "Bay_02",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Hanging rosary string in Pharloom Bay (Bay_02). Hit it until all its beads have dropped.",
+          "description": "Hanging rosary string in Pharloom Bay (Bay_02), in the upper left of the room. Hit it until all its beads have dropped.",
           "flag": "ant_rosary_string (3)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-02-ant-rosary-string-3",
           "label": "Hanging Rosary String: Pharloom Bay #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.214,
+            "y": 0.162,
+            "zoom": 2
+          },
           "required": 0,
           "scene": "Bay_02",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Barnacle net holding rosaries in the Undersea (Bay_Island_Twins). Break it to release them.",
+          "description": "Barnacle net holding rosaries in the Twin Isles (Bay_Island_Twins), at the bottom of the room. Break it to release them.",
           "flag": "barnacle_shell_net_break Large Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-island-twins-barnacle-shell-net-break-large-rosary-variant",
           "label": "Barnacle Rosary Net: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.572,
+            "y": 0.76,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island_Twins",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Barnacle net holding rosaries in the Undersea (Bay_Island_Twins). Break it to release them.",
+          "description": "Barnacle net holding rosaries in the Twin Isles (Bay_Island_Twins), on the left side of the room. Break it to release them.",
           "flag": "barnacle_shell_net_break Small Rosary Variant (3)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-island-twins-barnacle-shell-net-break-small-rosary-variant-3",
           "label": "Barnacle Rosary Net: Undersea #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.537,
+            "y": 0.72,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island_Twins",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Barnacle net holding rosaries in Scourer's Fort (Bay_Fort_10). Break it to release them.",
+          "description": "Barnacle net holding rosaries in Scourer's Fort (Bay_Fort_10), on the left side of the room. Break it to release them.",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-fort-10-barnacle-shell-net-break-small-rosary-variant",
           "label": "Barnacle Rosary Net: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.479,
+            "y": 0.211,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Fort_10",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Barnacle net holding rosaries in Scourer's Fort (Bay_Fort_10). Break it to release them.",
+          "description": "Barnacle net holding rosaries in Scourer's Fort (Bay_Fort_10), on the left side of the room. Break it to release them.",
           "flag": "barnacle_shell_net_break Small Rosary Variant (1)",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-fort-10-barnacle-shell-net-break-small-rosary-variant-1",
           "label": "Barnacle Rosary Net: Scourer's Fort #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.48,
+            "y": 0.211,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Fort_10",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Barnacle net holding rosaries in the Dauntilus (Bay_Ship_04). Break it to release them.",
+          "description": "Barnacle net holding rosaries in the Dauntilus (Bay_Ship_04), on the right side of the room. Break it to release them.",
           "flag": "barnacle_shell_net_break Small Rosary Variant",
           "icon": "completion/Hanging_Rosary_String.png",
           "id": "hanging-string-bay-ship-04-barnacle-shell-net-break-small-rosary-variant",
           "label": "Barnacle Rosary Net: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "hanging-rosary-strings",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.652,
+            "y": 0.42,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Ship_04",
+          "showOnMap": true,
           "type": "sceneInt"
         }
       ],
@@ -11878,686 +12193,1085 @@
         },
         {
           "act": 2,
-          "description": "Breakable wall in Pharloom Bay (Bay_02). Break it to open the way.",
+          "description": "Breakable wall in Pharloom Bay (Bay_02), on the left side of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-02-breakable-wall",
           "label": "Breakable Wall: Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.195,
+            "y": 0.187,
+            "zoom": 2
+          },
           "scene": "Bay_02",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Pharloom Bay (Bay_03). Break it to open the way.",
+          "description": "Breakable wall in Pharloom Bay (Bay_03), on the right side of the room. Break it to open the way.",
           "flag": "Breakable Wall_Silhouette",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-03-breakable-wall-silhouette",
           "label": "Breakable Wall: Pharloom Bay #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.153,
+            "y": 0.272,
+            "zoom": 2
+          },
           "scene": "Bay_03",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in Pharloom Bay (Bay_04). It can only be opened from one side.",
+          "description": "One-way wall in Pharloom Bay (Bay_04), on the left side of the room. It can only be opened from one side.",
           "flag": "BayReturnOnewayWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-04-bayreturnonewaywall",
           "label": "One-Way Wall: Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.019,
+            "y": 0.254,
+            "zoom": 2
+          },
           "scene": "Bay_04",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Pharloom Bay (Bay_05). Break it to open the way.",
+          "description": "Breakable wall in the passage between the Putrified Ducts and Pharloom Bay (Bay_05), at the bottom of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-breakable-wall",
           "label": "Breakable Wall: Pharloom Bay #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.271,
+            "y": 0.112,
+            "zoom": 2
+          },
           "scene": "Bay_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Pharloom Bay (Bay_05). Break it to open the way.",
+          "description": "Breakable wall in the passage between the Putrified Ducts and Pharloom Bay (Bay_05), at the bottom of the room. Break it to open the way.",
           "flag": "Breakable Wall (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-breakable-wall-1",
           "label": "Breakable Wall: Pharloom Bay #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.269,
+            "y": 0.12,
+            "zoom": 2
+          },
           "scene": "Bay_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Pharloom Bay (Bay_05). Break it to open the way.",
+          "description": "Breakable wall in the passage between the Putrified Ducts and Pharloom Bay (Bay_05), at the bottom of the room. Break it to open the way.",
           "flag": "Breakable Wall (2)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-breakable-wall-2",
           "label": "Breakable Wall: Pharloom Bay #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.266,
+            "y": 0.12,
+            "zoom": 2
+          },
           "scene": "Bay_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in Pharloom Bay (Bay_05). Break through it to open the way.",
+          "description": "Collapsing floor in the passage between the Putrified Ducts and Pharloom Bay (Bay_05), at the bottom of the room. Break through it to open the way.",
           "flag": "Collapser Small",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-collapser-small",
           "label": "Collapsing Floor: Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.274,
+            "y": 0.105,
+            "zoom": 2
+          },
           "scene": "Bay_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in Pharloom Bay (Bay_05). Break through it to open the way.",
+          "description": "Collapsing floor in the passage between the Putrified Ducts and Pharloom Bay (Bay_05), on the right side of the room. Break through it to open the way.",
           "flag": "Collapser Small (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-collapser-small-1",
           "label": "Collapsing Floor: Pharloom Bay #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.281,
+            "y": 0.096,
+            "zoom": 2
+          },
           "scene": "Bay_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in Pharloom Bay (Bay_05). Break through it to open the way.",
+          "description": "Collapsing floor in the passage between the Putrified Ducts and Pharloom Bay (Bay_05), at the bottom of the room. Break through it to open the way.",
           "flag": "Collapser Small (2)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-collapser-small-2",
           "label": "Collapsing Floor: Pharloom Bay #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.278,
+            "y": 0.122,
+            "zoom": 2
+          },
           "scene": "Bay_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in Pharloom Bay (Bay_05). Break through it to open the way.",
+          "description": "Collapsing floor in the passage between the Putrified Ducts and Pharloom Bay (Bay_05), on the left side of the room. Break through it to open the way.",
           "flag": "Collapser Small (3)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-05-collapser-small-3",
           "label": "Collapsing Floor: Pharloom Bay #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.246,
+            "y": 0.09,
+            "zoom": 2
+          },
           "scene": "Bay_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in the Undersea (Bay_Island_Clam). Break through it to open the way.",
+          "description": "Collapsing floor in Clambite Cove (Bay_Island_Clam), at the bottom of the room. Break through it to open the way.",
           "flag": "Collapser Small",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-clam-collapser-small",
           "label": "Collapsing Floor: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.707,
+            "y": 0.787,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in the Undersea (Bay_Island_Twins). Break it to open the way.",
+          "description": "Breakable wall in the Twin Isles (Bay_Island_Twins), at the bottom of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-twins-breakable-wall",
           "label": "Breakable Wall: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.545,
+            "y": 0.751,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Twins",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in the Undersea (Bay_Island_Twins). Break through it to open the way.",
+          "description": "Collapsing floor in the Twin Isles (Bay_Island_Twins), on the left side of the room. Break through it to open the way.",
           "flag": "Collapser Small",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-twins-collapser-small",
           "label": "Collapsing Floor: Undersea #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.543,
+            "y": 0.739,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Twins",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in Saltbreak Manor (Bay_Mansion). It can only be opened from one side.",
+          "description": "One-way wall in Saltbreak Manor (Bay_Mansion), at the bottom of the room. It can only be opened from one side.",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-one-way-wall",
           "label": "One-Way Wall: Saltbreak Manor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.233,
+            "y": 0.784,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in Saltbreak Manor (Bay_Mansion). It can only be opened from one side.",
+          "description": "One-way wall in Saltbreak Manor (Bay_Mansion), at the bottom of the room. It can only be opened from one side.",
           "flag": "ReelbugRoomOneWay",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-reelbugroomoneway",
           "label": "One-Way Wall: Saltbreak Manor #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.197,
+            "y": 0.772,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in Saltbreak Manor (Bay_Mansion_Basement). Break it to open the way.",
+          "description": "Wooden plank wall in the basement of Saltbreak Manor (Bay_Mansion_Basement), in the upper right of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_swamp",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-basement-plank-wall-cluster-swamp",
           "label": "Plank Wall: Saltbreak Manor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.229,
+            "y": 0.807,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion_Basement",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Saltbreak Manor (Bay_Mansion_Interior). Break it to open the way.",
+          "description": "Breakable wall in inside Saltbreak Manor (Bay_Mansion_Interior), in the lower right of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-interior-breakable-wall",
           "label": "Breakable Wall: Saltbreak Manor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.229,
+            "y": 0.792,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion_Interior",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in Saltbreak Manor (Bay_Mansion_Interior). It can only be opened from one side.",
+          "description": "One-way wall in inside Saltbreak Manor (Bay_Mansion_Interior), on the right side of the room. It can only be opened from one side.",
           "flag": "ReelbugRoomOneWay",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-mansion-interior-reelbugroomoneway",
           "label": "One-Way Wall: Saltbreak Manor #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.207,
+            "y": 0.776,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion_Interior",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Scourer's Fort (Bay_Fort_01). Break it to open the way.",
+          "description": "Breakable wall in Scourer's Fort (Bay_Fort_01), in the lower right of the room. Break it to open the way.",
           "flag": "FortEntranceBreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-01-fortentrancebreakwall",
           "label": "Breakable Wall: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.383,
+            "y": 0.282,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_01",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Scourer's Fort (Bay_Fort_02). Break it to open the way.",
+          "description": "Breakable wall in Scourer's Fort (Bay_Fort_02), in the lower left of the room. Break it to open the way.",
           "flag": "FortEntranceBreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-02-fortentrancebreakwall",
           "label": "Breakable Wall: Scourer's Fort #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.385,
+            "y": 0.28,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_02",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Scourer's Fort (Bay_Fort_03). Break it to open the way.",
+          "description": "Breakable wall in Scourer's Fort (Bay_Fort_03), on the right side of the room. Break it to open the way.",
           "flag": "FortStoreroomBreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-03-fortstoreroombreakwall",
           "label": "Breakable Wall: Scourer's Fort #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.419,
+            "y": 0.232,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_03",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Scourer's Fort (Bay_Fort_06). Break it to open the way.",
+          "description": "Breakable wall in Scourer's Fort (Bay_Fort_06), in the lower right of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-06-breakable-wall",
           "label": "Breakable Wall: Scourer's Fort #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.375,
+            "y": 0.25,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_06",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Scourer's Fort (Bay_Fort_07). Break it to open the way.",
+          "description": "Breakable wall in Scourer's Fort (Bay_Fort_07), in the lower left of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-07-breakable-wall",
           "label": "Breakable Wall: Scourer's Fort #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.439,
+            "y": 0.284,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_07",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in Scourer's Fort (Bay_Fort_08). It can only be opened from one side.",
+          "description": "One-way wall in Scourer's Fort (Bay_Fort_08), in the middle of the room. It can only be opened from one side.",
           "flag": "One Way Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-08-one-way-wall",
           "label": "One-Way Wall: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.433,
+            "y": 0.111,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in Scourer's Fort (Bay_Fort_08). Break it to open the way.",
+          "description": "Wooden plank wall in Scourer's Fort (Bay_Fort_08), in the upper left of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_swamp (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-08-plank-wall-cluster-swamp-1",
           "label": "Plank Wall: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.416,
+            "y": 0.104,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Scourer's Fort (Bay_Fort_10). Break it to open the way.",
+          "description": "Breakable wall in Scourer's Fort (Bay_Fort_10), in the upper left of the room. Break it to open the way.",
           "flag": "FortRoofBreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-10-fortroofbreakwall",
           "label": "Breakable Wall: Scourer's Fort #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.471,
+            "y": 0.15,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_10",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Scourer's Fort (Bay_Fort_11). Break it to open the way.",
+          "description": "Breakable wall in Scourer's Fort (Bay_Fort_11), in the lower left of the room. Break it to open the way.",
           "flag": "FortStoreroomBreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-11-fortstoreroombreakwall",
           "label": "Breakable Wall: Scourer's Fort #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.419,
+            "y": 0.231,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_11",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Scourer's Fort (Bay_Fort_13). Break it to open the way.",
+          "description": "Breakable wall in Scourer's Fort (Bay_Fort_13), in the lower right of the room. Break it to open the way.",
           "flag": "FortRoofBreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-fort-13-fortroofbreakwall",
           "label": "Breakable Wall: Scourer's Fort #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.468,
+            "y": 0.149,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_13",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in the Drowned Depths (Bay_Cave_05). Break it to open the way.",
+          "description": "Breakable wall in the Drowned Depths (Bay_Cave_05), in the upper left of the room. Break it to open the way.",
           "flag": "BayCave05BreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-05-baycave05breakwall",
           "label": "Breakable Wall: Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.178,
+            "y": 0.421,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in the Drowned Depths (Bay_Cave_05). Break it to open the way.",
+          "description": "Breakable wall in the Drowned Depths (Bay_Cave_05), on the right side of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-05-breakable-wall",
           "label": "Breakable Wall: Drowned Depths #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.248,
+            "y": 0.435,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in the Drowned Depths (Bay_Cave_06). Break it to open the way.",
+          "description": "Breakable wall in the Drowned Depths (Bay_Cave_06), in the upper right of the room. Break it to open the way.",
           "flag": "BayCave05BreakWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-06-baycave05breakwall",
           "label": "Breakable Wall: Drowned Depths #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.182,
+            "y": 0.423,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_06",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in the Drowned Depths (Bay_Cave_06). It can only be opened from one side.",
+          "description": "One-way wall in the Drowned Depths (Bay_Cave_06), at the bottom of the room. It can only be opened from one side.",
           "flag": "BayCaveSubOneWayWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-06-baycavesubonewaywall",
           "label": "One-Way Wall: Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.174,
+            "y": 0.477,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_06",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in the Drowned Depths (Bay_Cave_11). Break it to open the way.",
+          "description": "Breakable wall in the Drowned Depths (Bay_Cave_11), in the lower left of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-11-breakable-wall",
           "label": "Breakable Wall: Drowned Depths #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.395,
+            "y": 0.429,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_11",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in the Drowned Depths (Bay_Cave_12). Break it to open the way.",
+          "description": "Breakable wall in the Drowned Depths (Bay_Cave_12), in the lower left of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-12-breakable-wall",
           "label": "Breakable Wall: Drowned Depths #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.275,
+            "y": 0.542,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_12",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in the Drowned Depths (Bay_Cave_Sub). It can only be opened from one side.",
+          "description": "One-way wall in the Drowned Depths (Bay_Cave_Sub), in the lower left of the room. It can only be opened from one side.",
           "flag": "BayCaveSubOneWayWall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-cave-sub-baycavesubonewaywall",
           "label": "One-Way Wall: Drowned Depths #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.181,
+            "y": 0.477,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_Sub",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in the Dauntilus (Bay_Ship_01). It can only be opened from one side.",
+          "description": "One-way wall in the Dauntilus (Bay_Ship_01), in the upper right of the room. It can only be opened from one side.",
           "flag": "One Way Wall (3)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-01-one-way-wall-3",
           "label": "One-Way Wall: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.655,
+            "y": 0.377,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_01",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_01). Break it to open the way.",
+          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_01), at the top of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_ship_pipes (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-01-plank-wall-cluster-ship-pipes-1",
           "label": "Plank Wall: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.62,
+            "y": 0.377,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_01",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in the Dauntilus (Bay_Ship_02). It can only be opened from one side.",
+          "description": "One-way wall in the Dauntilus (Bay_Ship_02), on the right side of the room. It can only be opened from one side.",
           "flag": "One Way Wall (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-02-one-way-wall-1",
           "label": "One-Way Wall: The Dauntilus #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.585,
+            "y": 0.396,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_02",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_02). Break it to open the way.",
+          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_02), in the upper right of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_ship_pipes (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-02-plank-wall-cluster-ship-pipes-1",
           "label": "Plank Wall: The Dauntilus #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.607,
+            "y": 0.377,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_02",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_02). Break it to open the way.",
+          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_02), in the upper right of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_ship_pipes (2)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-02-plank-wall-cluster-ship-pipes-2",
           "label": "Plank Wall: The Dauntilus #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.596,
+            "y": 0.377,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_02",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_02). Break it to open the way.",
+          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_02), in the upper right of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_ship_pipes (3)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-02-plank-wall-cluster-ship-pipes-3",
           "label": "Plank Wall: The Dauntilus #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.587,
+            "y": 0.377,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_02",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_03). Break it to open the way.",
+          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_03), in the upper right of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_ship_pipes (4)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-03-plank-wall-cluster-ship-pipes-4",
           "label": "Plank Wall: The Dauntilus #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.558,
+            "y": 0.38,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_03",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in the Dauntilus (Bay_Ship_04). Break through it to open the way.",
+          "description": "Collapsing floor in the Dauntilus (Bay_Ship_04), on the right side of the room. Break through it to open the way.",
           "flag": "Collapser Small",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-04-collapser-small",
           "label": "Collapsing Floor: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.648,
+            "y": 0.423,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_04",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_04). Break it to open the way.",
+          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_04), in the lower right of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_ship_pipes",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-04-plank-wall-cluster-ship-pipes",
           "label": "Plank Wall: The Dauntilus #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.624,
+            "y": 0.428,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_04",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_04). Break it to open the way.",
+          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_04), on the right side of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_ship_pipes (3)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-04-plank-wall-cluster-ship-pipes-3",
           "label": "Plank Wall: The Dauntilus #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.652,
+            "y": 0.419,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_04",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in the Dauntilus (Bay_Ship_05). It can only be opened from one side.",
+          "description": "One-way wall in the Dauntilus (Bay_Ship_05), in the upper right of the room. It can only be opened from one side.",
           "flag": "One Way Wall (2)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-05-one-way-wall-2",
           "label": "One-Way Wall: The Dauntilus #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.664,
+            "y": 0.385,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in the Dauntilus (Bay_Ship_08). Break it to open the way.",
+          "description": "Breakable wall in the Dauntilus (Bay_Ship_08), in the upper left of the room. Break it to open the way.",
           "flag": "Breakable Wall A",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-breakable-wall-a",
           "label": "Breakable Wall: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.521,
+            "y": 0.395,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in the Dauntilus (Bay_Ship_08). Break it to open the way.",
+          "description": "Breakable wall in the Dauntilus (Bay_Ship_08), on the right side of the room. Break it to open the way.",
           "flag": "Breakable Wall B",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-breakable-wall-b",
           "label": "Breakable Wall: The Dauntilus #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.556,
+            "y": 0.409,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in the Dauntilus (Bay_Ship_08). Break through it to open the way.",
+          "description": "Collapsing floor in the Dauntilus (Bay_Ship_08), in the middle of the room. Break through it to open the way.",
           "flag": "Collapser Small",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-collapser-small",
           "label": "Collapsing Floor: The Dauntilus #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.543,
+            "y": 0.412,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in the Dauntilus (Bay_Ship_08). It can only be opened from one side.",
+          "description": "One-way wall in the Dauntilus (Bay_Ship_08), in the upper right of the room. It can only be opened from one side.",
           "flag": "One Way Wall (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-one-way-wall-1",
           "label": "One-Way Wall: The Dauntilus #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.577,
+            "y": 0.401,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "One-way wall in the Dauntilus (Bay_Ship_08). It can only be opened from one side.",
+          "description": "One-way wall in the Dauntilus (Bay_Ship_08), at the top of the room. It can only be opened from one side.",
           "flag": "One Way Wall (4)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-one-way-wall-4",
           "label": "One-Way Wall: The Dauntilus #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.532,
+            "y": 0.403,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_08). Break it to open the way.",
+          "description": "Wooden plank wall in the Dauntilus (Bay_Ship_08), in the upper right of the room. Break it to open the way.",
           "flag": "plank_wall_cluster_ship_pipes (5)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-ship-08-plank-wall-cluster-ship-pipes-5",
           "label": "Plank Wall: The Dauntilus #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.561,
+            "y": 0.402,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in Gamorga (Bay_Island). Break through it to open the way.",
+          "description": "Collapsing floor in Gamorga (Bay_Island), at the bottom of the room. Break through it to open the way.",
           "flag": "Collapser Small",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-collapser-small",
           "label": "Collapsing Floor: Gamorga #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.818,
+            "y": 0.583,
+            "zoom": 2
+          },
           "scene": "Bay_Island",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in Gamorga (Bay_Island). Break through it to open the way.",
+          "description": "Collapsing floor in Gamorga (Bay_Island), at the bottom of the room. Break through it to open the way.",
           "flag": "Collapser Small (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-collapser-small-1",
           "label": "Collapsing Floor: Gamorga #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.823,
+            "y": 0.583,
+            "zoom": 2
+          },
           "scene": "Bay_Island",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Breakable wall in Gamorga (Bay_Island_Basement). Break it to open the way.",
+          "description": "Breakable wall in the caves beneath Gamorga (Bay_Island_Basement), on the right side of the room. Break it to open the way.",
           "flag": "Breakable Wall",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-basement-breakable-wall",
           "label": "Breakable Wall: Gamorga #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.871,
+            "y": 0.549,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Basement",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in Gamorga (Bay_Island_Basement_boss). Break through it to open the way.",
+          "description": "Collapsing floor in the caves beneath Gamorga (Bay_Island_Basement_boss). Break through it to open the way.",
           "flag": "Collapser Small",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-basement-boss-collapser-small",
           "label": "Collapsing Floor: Gamorga #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.804,
+            "y": 0.546,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Basement_boss",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Collapsing floor in Gamorga (Bay_Island_Basement_boss). Break through it to open the way.",
+          "description": "Collapsing floor in the caves beneath Gamorga (Bay_Island_Basement_boss). Break through it to open the way.",
           "flag": "Collapser Small (1)",
           "icon": "completion/Breakable_Wall.png",
           "id": "wall-bay-island-basement-boss-collapser-small-1",
           "label": "Collapsing Floor: Gamorga #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "breakable-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.804,
+            "y": 0.546,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Basement_boss",
+          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -12848,65 +13562,100 @@
         },
         {
           "act": 2,
-          "description": "Hanging rosary cache in Pharloom Bay (Bay_05). Hit it until it is empty.",
+          "description": "Hanging rosary cache in the passage between the Putrified Ducts and Pharloom Bay (Bay_05), in the lower left of the room. Hit it until it is empty.",
           "flag": "rosary_cache_hang",
           "icon": "completion/Rosary_Cache.png",
           "id": "rosary-cache-bay-05-rosary-cache-hang",
           "label": "Hanging Rosary Cache: Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-caches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.261,
+            "y": 0.118,
+            "zoom": 2
+          },
           "required": 2,
           "scene": "Bay_05",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Large pearl clam in the Undersea (Bay_Island_Clam). Break it open for its rosaries.",
+          "description": "Large pearl clam in Clambite Cove (Bay_Island_Clam), in the middle of the room. Break it open for its rosaries.",
           "flag": "pearl_clam_break_large",
           "icon": "completion/Rosary_Cache.png",
           "id": "rosary-cache-bay-island-clam-pearl-clam-break-large",
           "label": "Pearl Clam: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-caches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.715,
+            "y": 0.746,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Large pearl clam in the Undersea (Bay_Island_Clam). Break it open for its rosaries.",
+          "description": "Large pearl clam in Clambite Cove (Bay_Island_Clam), in the lower right of the room. Break it open for its rosaries.",
           "flag": "pearl_clam_break_large (1)",
           "icon": "completion/Rosary_Cache.png",
           "id": "rosary-cache-bay-island-clam-pearl-clam-break-large-1",
           "label": "Pearl Clam: Undersea #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-caches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.718,
+            "y": 0.798,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Pile of rosaries in Saltbreak Manor (Bay_Mansion). Break it to collect them.",
+          "description": "Pile of rosaries in Saltbreak Manor (Bay_Mansion), in the middle of the room. Break it to collect them.",
           "flag": "nest_rosary_pile (5)",
           "icon": "completion/Rosary_Cache.png",
           "id": "rosary-cache-bay-mansion-nest-rosary-pile-5",
           "label": "Rosary Pile: Saltbreak Manor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-caches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.221,
+            "y": 0.741,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Pile of rosaries in Saltbreak Manor (Bay_Mansion). Break it to collect them.",
+          "description": "Pile of rosaries in Saltbreak Manor (Bay_Mansion), in the middle of the room. Break it to collect them.",
           "flag": "nest_rosary_pile_small Variant",
           "icon": "completion/Rosary_Cache.png",
           "id": "rosary-cache-bay-mansion-nest-rosary-pile-small-variant",
           "label": "Rosary Pile: Saltbreak Manor #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "rosary-caches",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.225,
+            "y": 0.741,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion",
+          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -16707,335 +17456,517 @@
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Pharloom Bay (Bay_03). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Pharloom Bay (Bay_03), in the lower right of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-03-shell-shard-fossil-barnacle",
           "label": "Shell Shard Fossil: Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.153,
+            "y": 0.284,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_03",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Pharloom Bay (Bay_03). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Pharloom Bay (Bay_03), in the lower right of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-03-shell-shard-fossil-barnacle-1",
           "label": "Shell Shard Fossil: Pharloom Bay #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.153,
+            "y": 0.283,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_03",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Pharloom Bay (Bay_05). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in the passage between the Putrified Ducts and Pharloom Bay (Bay_05), on the left side of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Dustpen Tall (3)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-05-shell-shard-fossil-dustpen-tall-3",
           "label": "Shell Shard Fossil: Pharloom Bay #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.249,
+            "y": 0.096,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_05",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in the Undersea (Bay_Island_Clam). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Clambite Cove (Bay_Island_Clam), on the right side of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Clam Large Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-clam-shell-shard-fossil-clam-large-variant",
           "label": "Shell Shard Fossil: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.717,
+            "y": 0.741,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in the Undersea (Bay_Island_Clam). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Clambite Cove (Bay_Island_Clam), in the middle of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Clam Small Front Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-clam-shell-shard-fossil-clam-small-front-variant",
           "label": "Shell Shard Fossil: Undersea #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.716,
+            "y": 0.741,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in the Undersea (Bay_Island_Clam). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Clambite Cove (Bay_Island_Clam), on the right side of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Clam Small Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-clam-shell-shard-fossil-clam-small-variant",
           "label": "Shell Shard Fossil: Undersea #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.717,
+            "y": 0.741,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06), in the lower right of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-06-shell-shard-fossil-barnacle-variant",
           "label": "Shell Shard Fossil: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.376,
+            "y": 0.249,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Fort_06",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06), in the lower right of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Mid Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-06-shell-shard-fossil-mid-variant",
           "label": "Shell Shard Fossil: Scourer's Fort #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.378,
+            "y": 0.251,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Fort_06",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_06), in the lower right of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-06-shell-shard-fossil-tiny-egg",
           "label": "Shell Shard Fossil: Scourer's Fort #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.378,
+            "y": 0.248,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Fort_06",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shard barrel in Scourer's Fort (Bay_Fort_07). Hit it until it stops dropping shell shards.",
+          "description": "Shard barrel in Scourer's Fort (Bay_Fort_07), in the upper left of the room. Hit it until it stops dropping shell shards.",
           "flag": "Bay Shard Barrel",
           "icon": "completion/Shard_Barrel.png",
           "id": "shell-fossil-bay-fort-07-bay-shard-barrel",
           "label": "Shard Barrel: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.427,
+            "y": 0.264,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Fort_07",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Loose shell shard in Scourer's Fort (Bay_Fort_12). Pick it up.",
+          "description": "Loose shell shard in Scourer's Fort (Bay_Fort_12), on the right side of the room. Pick it up.",
           "flag": "Shell Shard 01 Persistent",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-12-shell-shard-01-persistent",
           "label": "Shell Shard: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.404,
+            "y": 0.127,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_12",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Loose shell shard in Scourer's Fort (Bay_Fort_12). Pick it up.",
+          "description": "Loose shell shard in Scourer's Fort (Bay_Fort_12), on the right side of the room. Pick it up.",
           "flag": "Shell Shard 01 Persistent (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-12-shell-shard-01-persistent-1",
           "label": "Shell Shard: Scourer's Fort #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.406,
+            "y": 0.127,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_12",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_13). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Scourer's Fort (Bay_Fort_13), at the top of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle large Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-fort-13-shell-shard-fossil-barnacle-large-variant",
           "label": "Shell Shard Fossil: Scourer's Fort #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.445,
+            "y": 0.137,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Fort_13",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in the Drowned Depths (Bay_Cave_01). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in the Drowned Depths (Bay_Cave_01), at the top of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle large Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-cave-01-shell-shard-fossil-barnacle-large-variant",
           "label": "Shell Shard Fossil: Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.169,
+            "y": 0.363,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Cave_01",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in the Drowned Depths (Bay_Cave_01). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in the Drowned Depths (Bay_Cave_01), in the upper right of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-cave-01-shell-shard-fossil-barnacle-variant",
           "label": "Shell Shard Fossil: Drowned Depths #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.17,
+            "y": 0.363,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Cave_01",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in the Drowned Depths (Bay_Cave_04). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in the Drowned Depths (Bay_Cave_04), in the upper right of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle large Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-cave-04-shell-shard-fossil-barnacle-large-variant",
           "label": "Shell Shard Fossil: Drowned Depths #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.249,
+            "y": 0.454,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Cave_04",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in the Drowned Depths (Bay_Cave_04). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in the Drowned Depths (Bay_Cave_04), in the upper right of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Barnacle Variant",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-cave-04-shell-shard-fossil-barnacle-variant",
           "label": "Shell Shard Fossil: Drowned Depths #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.25,
+            "y": 0.456,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Cave_04",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shard barrel in the Dauntilus (Bay_Ship_02). Hit it until it stops dropping shell shards.",
+          "description": "Shard barrel in the Dauntilus (Bay_Ship_02), on the right side of the room. Hit it until it stops dropping shell shards.",
           "flag": "Bay Shard Barrel Variant",
           "icon": "completion/Shard_Barrel.png",
           "id": "shell-fossil-bay-ship-02-bay-shard-barrel-variant",
           "label": "Shard Barrel: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.587,
+            "y": 0.402,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Ship_02",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shard barrel in the Dauntilus (Bay_Ship_05). Hit it until it stops dropping shell shards.",
+          "description": "Shard barrel in the Dauntilus (Bay_Ship_05), on the right side of the room. Hit it until it stops dropping shell shards.",
           "flag": "Bay Shard Barrel Variant (2)",
           "icon": "completion/Shard_Barrel.png",
           "id": "shell-fossil-bay-ship-05-bay-shard-barrel-variant-2",
           "label": "Shard Barrel: The Dauntilus #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.674,
+            "y": 0.424,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Ship_05",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shard barrel in the Dauntilus (Bay_Ship_08). Hit it until it stops dropping shell shards.",
+          "description": "Shard barrel in the Dauntilus (Bay_Ship_08), at the top of the room. Hit it until it stops dropping shell shards.",
           "flag": "Bay Shard Barrel Variant",
           "icon": "completion/Shard_Barrel.png",
           "id": "shell-fossil-bay-ship-08-bay-shard-barrel-variant",
           "label": "Shard Barrel: The Dauntilus #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.544,
+            "y": 0.403,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Loose shell shard in the Dauntilus (Bay_Ship_08). Pick it up.",
+          "description": "Loose shell shard in the Dauntilus (Bay_Ship_08), at the top of the room. Pick it up.",
           "flag": "Shell Shard 01 Persistent",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-ship-08-shell-shard-01-persistent",
           "label": "Shell Shard: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.544,
+            "y": 0.404,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Loose shell shard in the Dauntilus (Bay_Ship_08). Pick it up.",
+          "description": "Loose shell shard in the Dauntilus (Bay_Ship_08), at the top of the room. Pick it up.",
           "flag": "Shell Shard 03 Persistent",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-ship-08-shell-shard-03-persistent",
           "label": "Shell Shard: The Dauntilus #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.544,
+            "y": 0.404,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Loose shell shard in the Dauntilus (Bay_Ship_08). Pick it up.",
+          "description": "Loose shell shard in the Dauntilus (Bay_Ship_08), at the top of the room. Pick it up.",
           "flag": "Shell Shard 03 Persistent (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-ship-08-shell-shard-03-persistent-1",
           "label": "Shell Shard: The Dauntilus #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.544,
+            "y": 0.404,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Gamorga (Bay_Island). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Gamorga (Bay_Island), at the bottom of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-shell-shard-fossil-tiny-egg",
           "label": "Shell Shard Fossil: Gamorga #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.835,
+            "y": 0.54,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Gamorga (Bay_Island). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Gamorga (Bay_Island), at the bottom of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Egg (1)",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-shell-shard-fossil-tiny-egg-1",
           "label": "Shell Shard Fossil: Gamorga #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.835,
+            "y": 0.537,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island",
+          "showOnMap": true,
           "type": "sceneInt"
         },
         {
           "act": 2,
-          "description": "Shell shard deposit in Gamorga (Bay_Island). Hit it until it stops dropping shell shards.",
+          "description": "Shell shard deposit in Gamorga (Bay_Island), in the middle of the room. Hit it until it stops dropping shell shards.",
           "flag": "Shell Shard Fossil Tiny Front",
           "icon": "completion/Shards_large.png",
           "id": "shell-fossil-bay-island-shell-shard-fossil-tiny-front",
           "label": "Shell Shard Fossil: Gamorga #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "shell-shard-fossils",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.836,
+            "y": 0.534,
+            "zoom": 2
+          },
           "maximum": 0,
           "scene": "Bay_Island",
+          "showOnMap": true,
           "type": "sceneInt"
         }
       ],
@@ -18967,86 +19898,135 @@
         },
         {
           "act": 2,
-          "description": "Lever in Scourer's Fort (Bay_Fort_06). Hit it to open a gate or shortcut.",
+          "description": "Lever in Scourer's Fort (Bay_Fort_06), in the lower right of the room. Hit it to open a gate or shortcut.",
           "flag": "Bay Pirate Lever",
           "icon": "completion/Lever.png",
           "id": "lever-bay-fort-06-bay-pirate-lever",
           "label": "Lever: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "levers",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.374,
+            "y": 0.241,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_06",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Lever in Scourer's Fort (Bay_Fort_10). Hit it to open a gate or shortcut.",
+          "description": "Lever in Scourer's Fort (Bay_Fort_10), in the upper left of the room. Hit it to open a gate or shortcut.",
           "flag": "Bay Pirate Lever",
           "icon": "completion/Lever.png",
           "id": "lever-bay-fort-10-bay-pirate-lever",
           "label": "Lever: Scourer's Fort #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "levers",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.476,
+            "y": 0.166,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_10",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Lever in the Drowned Depths (Bay_Cave_Sub). Hit it to open a gate or shortcut.",
+          "description": "Lever in the Drowned Depths (Bay_Cave_Sub), at the top of the room. Hit it to open a gate or shortcut.",
           "flag": "Bay Pirate Lever",
           "icon": "completion/Lever.png",
           "id": "lever-bay-cave-sub-bay-pirate-lever",
           "label": "Lever: Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "levers",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.197,
+            "y": 0.465,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_Sub",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Lever in the Drowned Depths (Bay_Cave_Sub). Hit it to open a gate or shortcut.",
+          "description": "Lever in the Drowned Depths (Bay_Cave_Sub), on the left side of the room. Hit it to open a gate or shortcut.",
           "flag": "Bay Pirate Lever (1)",
           "icon": "completion/Lever.png",
           "id": "lever-bay-cave-sub-bay-pirate-lever-1",
           "label": "Lever: Drowned Depths #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "levers",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.196,
+            "y": 0.472,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_Sub",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Lever in Gamorga (Bay_Island). Hit it to open a gate or shortcut.",
+          "description": "Lever in Gamorga (Bay_Island), in the middle of the room. Hit it to open a gate or shortcut.",
           "flag": "cog_lever_1",
           "icon": "completion/Lever.png",
           "id": "lever-bay-island-cog-lever-1",
           "label": "Lever: Gamorga #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "levers",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.851,
+            "y": 0.531,
+            "zoom": 2
+          },
           "scene": "Bay_Island",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Lever in Gamorga (Bay_Island). Hit it to open a gate or shortcut.",
+          "description": "Lever in Gamorga (Bay_Island), in the lower right of the room. Hit it to open a gate or shortcut.",
           "flag": "cog_lever_2",
           "icon": "completion/Lever.png",
           "id": "lever-bay-island-cog-lever-2",
           "label": "Lever: Gamorga #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "levers",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.9,
+            "y": 0.596,
+            "zoom": 2
+          },
           "scene": "Bay_Island",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Lever in Gamorga (Bay_Island). Hit it to open a gate or shortcut.",
+          "description": "Lever in Gamorga (Bay_Island), in the middle of the room. Hit it to open a gate or shortcut.",
           "flag": "cog_lever_3",
           "icon": "completion/Lever.png",
           "id": "lever-bay-island-cog-lever-3",
           "label": "Lever: Gamorga #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "levers",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.82,
+            "y": 0.504,
+            "zoom": 2
+          },
           "scene": "Bay_Island",
+          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -20767,182 +21747,287 @@
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in Clambite Cove (Bay_Island_Clam), at the bottom of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-mid",
           "label": "Coral Wall: Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.706,
+            "y": 0.791,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in Clambite Cove (Bay_Island_Clam), at the bottom of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-mid-1",
           "label": "Coral Wall: Undersea #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.705,
+            "y": 0.791,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in Clambite Cove (Bay_Island_Clam), at the bottom of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall",
           "label": "Coral Wall: Undersea #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.703,
+            "y": 0.773,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in Clambite Cove (Bay_Island_Clam), at the bottom of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-1",
           "label": "Coral Wall: Undersea #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.702,
+            "y": 0.773,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in Clambite Cove (Bay_Island_Clam), in the middle of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-2",
           "label": "Coral Wall: Undersea #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.712,
+            "y": 0.747,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in Clambite Cove (Bay_Island_Clam), in the middle of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (3)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-3",
           "label": "Coral Wall: Undersea #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.714,
+            "y": 0.748,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in Clambite Cove (Bay_Island_Clam), at the bottom of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (4)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-4",
           "label": "Coral Wall: Undersea #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.714,
+            "y": 0.804,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Undersea (Bay_Island_Clam). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in Clambite Cove (Bay_Island_Clam), in the lower right of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (5)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-island-clam-crust-wall-clam-tall-5",
           "label": "Coral Wall: Undersea #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.719,
+            "y": 0.797,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05), at the top of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-mid",
           "label": "Coral Wall: Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.226,
+            "y": 0.414,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05), at the top of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-mid-1",
           "label": "Coral Wall: Drowned Depths #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.242,
+            "y": 0.419,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05), at the top of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-mid-2",
           "label": "Coral Wall: Drowned Depths #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.238,
+            "y": 0.419,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05), at the top of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Mid (3)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-mid-3",
           "label": "Coral Wall: Drowned Depths #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.221,
+            "y": 0.419,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05), at the top of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-tall",
           "label": "Coral Wall: Drowned Depths #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.21,
+            "y": 0.416,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05), at the top of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (1)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-tall-1",
           "label": "Coral Wall: Drowned Depths #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.22,
+            "y": 0.414,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05). Hit it until it crumbles.",
+          "description": "Coral crust blocking the way in the Drowned Depths (Bay_Cave_05), in the middle of the room. Hit it until it crumbles.",
           "flag": "Crust Wall Clam Tall (2)",
           "icon": "completion/Coral_Wall.png",
           "id": "coral-wall-bay-cave-05-crust-wall-clam-tall-2",
           "label": "Coral Wall: Drowned Depths #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "coral-walls",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.231,
+            "y": 0.424,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
+          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -21485,38 +22570,59 @@
         },
         {
           "act": 2,
-          "description": "Large silk grub cocoon in Scourer's Fort (Bay_Fort_04). Break it open.",
+          "description": "Large silk grub cocoon in Scourer's Fort (Bay_Fort_04), on the right side of the room. Break it open.",
           "flag": "Silk Grub Large Cocoon",
           "icon": "completion/Silk_Cocoon.png",
           "id": "silk-cocoon-bay-fort-04-silk-grub-large-cocoon",
           "label": "Silk Grub Cocoon: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "silk-grub-cocoons",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.47,
+            "y": 0.203,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_04",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Small silk grub cocoon in Scourer's Fort (Bay_Fort_04). Break it open.",
+          "description": "Small silk grub cocoon in Scourer's Fort (Bay_Fort_04), in the upper right of the room. Break it open.",
           "flag": "Silk Grub Small Cocoon 1",
           "icon": "completion/Silk_Cocoon.png",
           "id": "silk-cocoon-bay-fort-04-silk-grub-small-cocoon-1",
           "label": "Silk Grub Cocoon: Scourer's Fort #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "silk-grub-cocoons",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.47,
+            "y": 0.202,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_04",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Small silk grub cocoon in Scourer's Fort (Bay_Fort_04). Break it open.",
+          "description": "Small silk grub cocoon in Scourer's Fort (Bay_Fort_04), in the upper right of the room. Break it open.",
           "flag": "Silk Grub Small Cocoon 1 (1)",
           "icon": "completion/Silk_Cocoon.png",
           "id": "silk-cocoon-bay-fort-04-silk-grub-small-cocoon-1-1",
           "label": "Silk Grub Cocoon: Scourer's Fort #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "silk-grub-cocoons",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.469,
+            "y": 0.202,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_04",
+          "showOnMap": true,
           "type": "sceneBool"
         }
       ],
@@ -21831,26 +22937,40 @@
         },
         {
           "act": 2,
-          "description": "Chest in Scourer's Fort (Bay_Fort_14). Open it to get what is inside.",
+          "description": "Chest in Scourer's Fort (Bay_Fort_14), on the left side of the room. Open it to get what is inside.",
           "flag": "Bay Chest",
           "icon": "completion/Chest.png",
           "id": "chest-bay-fort-14-bay-chest",
           "label": "Chest: Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "chests",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.446,
+            "y": 0.167,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_14",
+          "showOnMap": true,
           "type": "sceneBool"
         },
         {
           "act": 2,
-          "description": "Chest in the Dauntilus (Bay_Ship_02). Open it to get what is inside.",
+          "description": "Chest in the Dauntilus (Bay_Ship_02), on the right side of the room. Open it to get what is inside.",
           "flag": "Bay Chest Variant",
           "icon": "completion/Chest.png",
           "id": "chest-bay-ship-02-bay-chest-variant",
           "label": "Chest: The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
           "mapCategory": "chests",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.589,
+            "y": 0.41,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_02",
+          "showOnMap": true,
           "type": "sceneBool"
         }
       ],

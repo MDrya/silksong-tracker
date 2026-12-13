@@ -8775,82 +8775,130 @@
       "items": [
         {
           "act": 2,
-          "description": "Room Bay_01.",
+          "description": "Room Bay_01 in Pharloom Bay.",
           "id": "scene-bay-01",
           "label": "Pharloom Bay #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.223,
+            "y": 0.265,
+            "zoom": 2
+          },
           "scene": "Bay_01",
           "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_01_boss.",
+          "description": "Room Bay_01_boss in Pharloom Bay.",
           "id": "scene-bay-01-boss",
           "label": "Pharloom Bay #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.223,
+            "y": 0.265,
+            "zoom": 2
+          },
           "scene": "Bay_01_boss",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_02.",
+          "description": "Room Bay_02 in Pharloom Bay.",
           "id": "scene-bay-02",
           "label": "Pharloom Bay #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.242,
+            "y": 0.182,
+            "zoom": 2
+          },
           "scene": "Bay_02",
           "secrets": ["Remasker New", "Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_03.",
+          "description": "Room Bay_03 in Pharloom Bay.",
           "id": "scene-bay-03",
           "label": "Pharloom Bay #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.149,
+            "y": 0.271,
+            "zoom": 2
+          },
           "scene": "Bay_03",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_04.",
+          "description": "Room Bay_04 in Pharloom Bay.",
           "id": "scene-bay-04",
           "label": "Pharloom Bay #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.079,
+            "y": 0.253,
+            "zoom": 2
+          },
           "scene": "Bay_04",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_05.",
+          "description": "Room Bay_05 in the passage between the Putrified Ducts and Pharloom Bay.",
           "id": "scene-bay-05",
           "label": "Pharloom Bay #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.271,
+            "y": 0.087,
+            "zoom": 2
+          },
           "scene": "Bay_05",
           "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_06.",
+          "description": "Room Bay_06 in Pharloom Bay.",
           "id": "scene-bay-06",
           "label": "Pharloom Bay #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.176,
+            "y": 0.175,
+            "zoom": 2
+          },
           "scene": "Bay_06",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_House.",
+          "description": "Room Bay_House in Pharloom Bay.",
           "id": "scene-bay-house",
           "label": "Pharloom Bay #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.167,
+            "y": 0.283,
+            "zoom": 2
+          },
           "scene": "Bay_House",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Pirate_Intro.",
+          "description": "Room Bay_Pirate_Intro in Pharloom Bay.",
           "id": "scene-bay-pirate-intro",
           "label": "Pharloom Bay #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8859,10 +8907,16 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Shop.",
+          "description": "Room Bay_Shop in Squill's shop in Pharloom Bay.",
           "id": "scene-bay-shop",
           "label": "Pharloom Bay #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.201,
+            "y": 0.288,
+            "zoom": 2
+          },
           "scene": "Bay_Shop",
           "type": "sceneVisited"
         }
@@ -8874,7 +8928,7 @@
       "items": [
         {
           "act": 2,
-          "description": "Room Bay_Armada.",
+          "description": "Room Bay_Armada in Hatchery Rock.",
           "id": "scene-bay-armada",
           "label": "Undersea #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8883,10 +8937,16 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Clam.",
+          "description": "Room Bay_Island_Clam in Clambite Cove.",
           "id": "scene-bay-island-clam",
           "label": "Undersea #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.696,
+            "y": 0.749,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Clam",
           "secrets": [
             "Inverse Remasker",
@@ -8898,54 +8958,84 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Pillars.",
+          "description": "Room Bay_Island_Pillars in The Pillars.",
           "id": "scene-bay-island-pillars",
           "label": "Undersea #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.851,
+            "y": 0.741,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Pillars",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Tavern.",
+          "description": "Room Bay_Island_Tavern in The Salty Shell.",
           "id": "scene-bay-island-tavern",
           "label": "Undersea #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.43,
+            "y": 0.721,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Tavern",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Tavern_Interior.",
+          "description": "Room Bay_Island_Tavern_Interior in inside the Salty Shell tavern.",
           "id": "scene-bay-island-tavern-interior",
           "label": "Undersea #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.431,
+            "y": 0.739,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Tavern_Interior",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Test.",
+          "description": "Room Bay_Island_Test in Sharpshoal Reef.",
           "id": "scene-bay-island-test",
           "label": "Undersea #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.221,
+            "y": 0.938,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Test",
           "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Twins.",
+          "description": "Room Bay_Island_Twins in the Twin Isles.",
           "id": "scene-bay-island-twins",
           "label": "Undersea #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.56,
+            "y": 0.727,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Twins",
           "secrets": ["Remasker New Sharp", "Remasker New Sharp (1)"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Open_Sea.",
+          "description": "Room Bay_Open_Sea in the open sea.",
           "id": "scene-bay-open-sea",
           "label": "Undersea #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8954,7 +9044,7 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Raft.",
+          "description": "Room Bay_Raft in Reelers' Raft.",
           "id": "scene-bay-raft",
           "label": "Undersea #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8963,7 +9053,7 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Submersible.",
+          "description": "Room Bay_Submersible in the Seaswimmer.",
           "id": "scene-bay-submersible",
           "label": "Undersea #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8972,7 +9062,7 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Treasure_Island.",
+          "description": "Room Bay_Treasure_Island in Hatchery Rock.",
           "id": "scene-bay-treasure-island",
           "label": "Undersea #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -8987,29 +9077,47 @@
       "items": [
         {
           "act": 2,
-          "description": "Room Bay_Mansion.",
+          "description": "Room Bay_Mansion in Saltbreak Manor.",
           "id": "scene-bay-mansion",
           "label": "Saltbreak Manor #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.183,
+            "y": 0.747,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion",
           "secrets": ["Remasker New", "Remasker New (1)", "Remasker New (2)"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Mansion_Basement.",
+          "description": "Room Bay_Mansion_Basement in the basement of Saltbreak Manor.",
           "id": "scene-bay-mansion-basement",
           "label": "Saltbreak Manor #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.217,
+            "y": 0.815,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion_Basement",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Mansion_Interior.",
+          "description": "Room Bay_Mansion_Interior in inside Saltbreak Manor.",
           "id": "scene-bay-mansion-interior",
           "label": "Saltbreak Manor #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.153,
+            "y": 0.781,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion_Interior",
           "secrets": [
             "Remasker New",
@@ -9020,10 +9128,16 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Mansion_Interior_top.",
+          "description": "Room Bay_Mansion_Interior_top in inside Saltbreak Manor.",
           "id": "scene-bay-mansion-interior-top",
           "label": "Saltbreak Manor #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.162,
+            "y": 0.769,
+            "zoom": 2
+          },
           "scene": "Bay_Mansion_Interior_top",
           "secrets": [
             "Remasker New Sharp Ultra",
@@ -9039,166 +9153,274 @@
       "items": [
         {
           "act": 2,
-          "description": "Room Bay_Fort_01.",
+          "description": "Room Bay_Fort_01 in Scourer's Fort.",
           "id": "scene-bay-fort-01",
           "label": "Scourer's Fort #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.356,
+            "y": 0.272,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_01",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_01b.",
+          "description": "Room Bay_Fort_01b in Scourer's Fort.",
           "id": "scene-bay-fort-01b",
           "label": "Scourer's Fort #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.356,
+            "y": 0.272,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_01b",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_02.",
+          "description": "Room Bay_Fort_02 in Scourer's Fort.",
           "id": "scene-bay-fort-02",
           "label": "Scourer's Fort #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.396,
+            "y": 0.246,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_02",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_03.",
+          "description": "Room Bay_Fort_03 in Scourer's Fort.",
           "id": "scene-bay-fort-03",
           "label": "Scourer's Fort #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.414,
+            "y": 0.234,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_03",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_04.",
+          "description": "Room Bay_Fort_04 in Scourer's Fort.",
           "id": "scene-bay-fort-04",
           "label": "Scourer's Fort #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.446,
+            "y": 0.205,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_04",
           "secrets": ["Remasker New Sharp Ultra"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_05.",
+          "description": "Room Bay_Fort_05 in Scourer's Fort.",
           "id": "scene-bay-fort-05",
           "label": "Scourer's Fort #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.428,
+            "y": 0.188,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_05",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_06.",
+          "description": "Room Bay_Fort_06 in Scourer's Fort.",
           "id": "scene-bay-fort-06",
           "label": "Scourer's Fort #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.357,
+            "y": 0.194,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_06",
           "secrets": ["Remasker New Sharp"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_07.",
+          "description": "Room Bay_Fort_07 in Scourer's Fort.",
           "id": "scene-bay-fort-07",
           "label": "Scourer's Fort #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.47,
+            "y": 0.272,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_07",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_08.",
+          "description": "Room Bay_Fort_08 in Scourer's Fort.",
           "id": "scene-bay-fort-08",
           "label": "Scourer's Fort #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.428,
+            "y": 0.113,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_08",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_08b.",
+          "description": "Room Bay_Fort_08b in Scourer's Fort.",
           "id": "scene-bay-fort-08b",
           "label": "Scourer's Fort #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.428,
+            "y": 0.113,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_08b",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_09.",
+          "description": "Room Bay_Fort_09 in Scourer's Fort.",
           "id": "scene-bay-fort-09",
           "label": "Scourer's Fort #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.445,
+            "y": 0.243,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_09",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_10.",
+          "description": "Room Bay_Fort_10 in Scourer's Fort.",
           "id": "scene-bay-fort-10",
           "label": "Scourer's Fort #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.495,
+            "y": 0.197,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_10",
           "secrets": ["Remasker New"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_11.",
+          "description": "Room Bay_Fort_11 in Scourer's Fort.",
           "id": "scene-bay-fort-11",
           "label": "Scourer's Fort #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.446,
+            "y": 0.223,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_11",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_12.",
+          "description": "Room Bay_Fort_12 in Scourer's Fort.",
           "id": "scene-bay-fort-12",
           "label": "Scourer's Fort #14",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.399,
+            "y": 0.128,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_12",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_13.",
+          "description": "Room Bay_Fort_13 in Scourer's Fort.",
           "id": "scene-bay-fort-13",
           "label": "Scourer's Fort #15",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.445,
+            "y": 0.144,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_13",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_14.",
+          "description": "Room Bay_Fort_14 in Scourer's Fort.",
           "id": "scene-bay-fort-14",
           "label": "Scourer's Fort #16",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.456,
+            "y": 0.164,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_14",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_15.",
+          "description": "Room Bay_Fort_15 in Scourer's Fort.",
           "id": "scene-bay-fort-15",
           "label": "Scourer's Fort #17",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.406,
+            "y": 0.074,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_15",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Fort_Sub.",
+          "description": "Room Bay_Fort_Sub in Scourer's Fort.",
           "id": "scene-bay-fort-sub",
           "label": "Scourer's Fort #18",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.466,
+            "y": 0.284,
+            "zoom": 2
+          },
           "scene": "Bay_Fort_Sub",
           "type": "sceneVisited"
         }
@@ -9210,46 +9432,76 @@
       "items": [
         {
           "act": 2,
-          "description": "Room Bay_Cave_01.",
+          "description": "Room Bay_Cave_01 in the Drowned Depths.",
           "id": "scene-bay-cave-01",
           "label": "Drowned Depths #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.16,
+            "y": 0.37,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_01",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_02.",
+          "description": "Room Bay_Cave_02 in the Drowned Depths.",
           "id": "scene-bay-cave-02",
           "label": "Drowned Depths #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.324,
+            "y": 0.437,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_02",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_03.",
+          "description": "Room Bay_Cave_03 in the Drowned Depths.",
           "id": "scene-bay-cave-03",
           "label": "Drowned Depths #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.119,
+            "y": 0.48,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_03",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_04.",
+          "description": "Room Bay_Cave_04 in the Drowned Depths.",
           "id": "scene-bay-cave-04",
           "label": "Drowned Depths #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.234,
+            "y": 0.462,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_04",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_05.",
+          "description": "Room Bay_Cave_05 in the Drowned Depths.",
           "id": "scene-bay-cave-05",
           "label": "Drowned Depths #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.227,
+            "y": 0.429,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_05",
           "secrets": [
             "Inverse Remasker",
@@ -9261,75 +9513,123 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_06.",
+          "description": "Room Bay_Cave_06 in the Drowned Depths.",
           "id": "scene-bay-cave-06",
           "label": "Drowned Depths #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.174,
+            "y": 0.443,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_06",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_07.",
+          "description": "Room Bay_Cave_07 in the Drowned Depths.",
           "id": "scene-bay-cave-07",
           "label": "Drowned Depths #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.329,
+            "y": 0.5,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_07",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_08.",
+          "description": "Room Bay_Cave_08 in the Drowned Depths.",
           "id": "scene-bay-cave-08",
           "label": "Drowned Depths #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.047,
+            "y": 0.485,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_08",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_09.",
+          "description": "Room Bay_Cave_09 in the Drowned Depths.",
           "id": "scene-bay-cave-09",
           "label": "Drowned Depths #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.195,
+            "y": 0.389,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_09",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_10.",
+          "description": "Room Bay_Cave_10 in the Drowned Depths.",
           "id": "scene-bay-cave-10",
           "label": "Drowned Depths #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.249,
+            "y": 0.569,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_10",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_11.",
+          "description": "Room Bay_Cave_11 in the Drowned Depths.",
           "id": "scene-bay-cave-11",
           "label": "Drowned Depths #11",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.411,
+            "y": 0.417,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_11",
           "secrets": ["Remasker New Sharp"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_12.",
+          "description": "Room Bay_Cave_12 in the Drowned Depths.",
           "id": "scene-bay-cave-12",
           "label": "Drowned Depths #12",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.287,
+            "y": 0.508,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_12",
           "secrets": ["Remasker New Sharp"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Cave_Sub.",
+          "description": "Room Bay_Cave_Sub in the Drowned Depths.",
           "id": "scene-bay-cave-sub",
           "label": "Drowned Depths #13",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.205,
+            "y": 0.472,
+            "zoom": 2
+          },
           "scene": "Bay_Cave_Sub",
           "type": "sceneVisited"
         }
@@ -9341,10 +9641,16 @@
       "items": [
         {
           "act": 2,
-          "description": "Room Bay_Ship_01.",
+          "description": "Room Bay_Ship_01 in the Dauntilus.",
           "id": "scene-bay-ship-01",
           "label": "The Dauntilus #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.594,
+            "y": 0.405,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_01",
           "secrets": [
             "Remasker New",
@@ -9355,10 +9661,16 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Ship_02.",
+          "description": "Room Bay_Ship_02 in the Dauntilus.",
           "id": "scene-bay-ship-02",
           "label": "The Dauntilus #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.556,
+            "y": 0.408,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_02",
           "secrets": [
             "Remasker New Sharp",
@@ -9371,29 +9683,47 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Ship_03.",
+          "description": "Room Bay_Ship_03 in the Dauntilus.",
           "id": "scene-bay-ship-03",
           "label": "The Dauntilus #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.533,
+            "y": 0.405,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_03",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Ship_04.",
+          "description": "Room Bay_Ship_04 in the Dauntilus.",
           "id": "scene-bay-ship-04",
           "label": "The Dauntilus #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.584,
+            "y": 0.412,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_04",
           "secrets": ["Remasker New Sharp"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Ship_05.",
+          "description": "Room Bay_Ship_05 in the Dauntilus.",
           "id": "scene-bay-ship-05",
           "label": "The Dauntilus #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.603,
+            "y": 0.409,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_05",
           "secrets": [
             "Remasker New Sharp",
@@ -9404,29 +9734,47 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Ship_06.",
+          "description": "Room Bay_Ship_06 in the Dauntilus.",
           "id": "scene-bay-ship-06",
           "label": "The Dauntilus #6",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.587,
+            "y": 0.408,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_06",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Ship_07.",
+          "description": "Room Bay_Ship_07 in the Dauntilus.",
           "id": "scene-bay-ship-07",
           "label": "The Dauntilus #7",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.543,
+            "y": 0.413,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_07",
           "secrets": ["Inverse Remasker", "Inverse Remasker (1)"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Ship_08.",
+          "description": "Room Bay_Ship_08 in the Dauntilus.",
           "id": "scene-bay-ship-08",
           "label": "The Dauntilus #8",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.539,
+            "y": 0.42,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_08",
           "secrets": [
             "Remasker New",
@@ -9441,16 +9789,22 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Ship_09.",
+          "description": "Room Bay_Ship_09 in the Dauntilus.",
           "id": "scene-bay-ship-09",
           "label": "The Dauntilus #9",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.644,
+            "y": 0.385,
+            "zoom": 2
+          },
           "scene": "Bay_Ship_09",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Ship_Escape.",
+          "description": "Room Bay_Ship_Escape in the Dauntilus.",
           "id": "scene-bay-ship-escape",
           "label": "The Dauntilus #10",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
@@ -9465,10 +9819,16 @@
       "items": [
         {
           "act": 2,
-          "description": "Room Bay_Island.",
+          "description": "Room Bay_Island in Gamorga.",
           "id": "scene-bay-island",
           "label": "Gamorga #1",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.839,
+            "y": 0.491,
+            "zoom": 2
+          },
           "scene": "Bay_Island",
           "secrets": [
             "Inverse Remasker",
@@ -9482,38 +9842,62 @@
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Basement.",
+          "description": "Room Bay_Island_Basement in the caves beneath Gamorga.",
           "id": "scene-bay-island-basement",
           "label": "Gamorga #2",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.804,
+            "y": 0.546,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Basement",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Basement_03.",
+          "description": "Room Bay_Island_Basement_03 in the caves beneath Gamorga.",
           "id": "scene-bay-island-basement-03",
           "label": "Gamorga #3",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.782,
+            "y": 0.6,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Basement_03",
           "secrets": ["Remasker New", "Remasker New (1)"],
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Basement_boss.",
+          "description": "Room Bay_Island_Basement_boss in the caves beneath Gamorga.",
           "id": "scene-bay-island-basement-boss",
           "label": "Gamorga #4",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.804,
+            "y": 0.546,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Basement_boss",
           "type": "sceneVisited"
         },
         {
           "act": 2,
-          "description": "Room Bay_Island_Lab.",
+          "description": "Room Bay_Island_Lab in the laboratory on Gamorga.",
           "id": "scene-bay-island-lab",
           "label": "Gamorga #5",
           "link": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.857,
+            "y": 0.392,
+            "zoom": 2
+          },
           "scene": "Bay_Island_Lab",
           "type": "sceneVisited"
         }

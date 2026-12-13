@@ -209,17 +209,23 @@
         },
         {
           "act": 2,
-          "description": "Main wish that leads to the Seafarer Crest, step 1 of 3.",
+          "description": "Main wish. Reclaim the shell the scourers stole. Leads to the Seafarer Crest.",
           "flag": "Bay Crest",
           "icon": "quest/Seek_Quest_Icon.png",
           "id": "wish-strength-of-the-sea-1",
           "label": "Strength of the Sea #1",
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.211,
+            "y": 0.287,
+            "zoom": 2
+          },
           "type": "quest"
         },
         {
           "act": 2,
-          "description": "Main wish that leads to the Seafarer Crest, step 2 of 3.",
+          "description": "Main wish, step 2 of 3. Solve the scourers' clues: four chimes across the islands lead to the Bluebloods' base.",
           "flag": "Bay Crest Pt2",
           "icon": "quest/Seek_Quest_Icon.png",
           "id": "wish-strength-of-the-sea-2",
@@ -229,12 +235,18 @@
         },
         {
           "act": 2,
-          "description": "Main wish that leads to the Seafarer Crest, step 3 of 3.",
+          "description": "Main wish, step 3 of 3. Reclaim the stolen shell inside Scourer's Fort; the Seafarer Crest waits at the shrine in Bay_Fort_08.",
           "flag": "Bay Crest Pt3",
           "icon": "quest/Seek_Quest_Icon.png",
           "id": "wish-strength-of-the-sea-3",
           "label": "Strength of the Sea #3",
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.432,
+            "y": 0.106,
+            "zoom": 2
+          },
           "type": "quest"
         }
       ],
@@ -446,37 +458,55 @@
         },
         {
           "act": 2,
-          "description": "Wayfarer wish, step 1 of 4.",
+          "description": "Speak to Meego atop Scourer's Fort (Bay_Fort_12), on the right side of the room.",
           "flag": "Bay Final Treasure Pre",
           "icon": "quest/wayfarer.png",
           "id": "wish-sea-of-sorrow-1",
           "label": "Sea of Sorrow #1",
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow_(Wish)",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.404,
+            "y": 0.126,
+            "zoom": 2
+          },
           "type": "quest"
         },
         {
           "act": 2,
-          "description": "Wayfarer wish, step 2 of 4. Bring a Lodestone.",
+          "description": "Find the Lodestone in the Drowned Depths (Bay_Cave_11), in the upper right of the room and bring it to Meego.",
           "flag": "Bay Final Treasure",
           "icon": "quest/wayfarer.png",
           "id": "wish-sea-of-sorrow-2",
           "label": "Sea of Sorrow #2",
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow_(Wish)",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.443,
+            "y": 0.407,
+            "zoom": 2
+          },
           "type": "quest"
         },
         {
           "act": 2,
-          "description": "Wayfarer wish, step 3 of 4.",
+          "description": "Return to Meego atop Scourer's Fort (Bay_Fort_12).",
           "flag": "Bay Final Treasure 2",
           "icon": "quest/wayfarer.png",
           "id": "wish-sea-of-sorrow-3",
           "label": "Sea of Sorrow #3",
           "link": "https://hollowknight.wiki/w/Sea_of_Sorrow_(Wish)",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.404,
+            "y": 0.126,
+            "zoom": 2
+          },
           "type": "quest"
         },
         {
           "act": 2,
-          "description": "Wayfarer wish, step 4 of 4.",
+          "description": "Travel to Hatchery Rock and claim the island's treasure before the Bluebloods.",
           "flag": "Bay Final Treasure Final",
           "icon": "quest/wayfarer.png",
           "id": "wish-sea-of-sorrow-4",
@@ -485,38 +515,41 @@
           "type": "quest"
         },
         {
-          "act": 2,
-          "description": "Wayfarer wish, step 1 of 3.",
+          "act": 3,
+          "description": "Act 3 wish on the Bellhart wishwall from Couriers Tipp and Pill. It is only offered if you have not reached Pharloom Bay yet; if you found the bay first it never appears.",
           "flag": "Courier Bay Access Pre",
           "icon": "quest/wayfarer.png",
           "id": "wish-the-forgotten-sea-1",
           "label": "The Forgotten Sea #1",
           "link": "https://hollowknight.wiki/w/Wishes",
+          "missable": true,
           "type": "quest"
         },
         {
-          "act": 2,
-          "description": "Wayfarer wish, step 2 of 3.",
+          "act": 3,
+          "description": "Reopen the path between Pharloom and the forgotten sea. The couriers think a route was found near Fleatopia.",
           "flag": "Courier Bay Access",
           "icon": "quest/wayfarer.png",
           "id": "wish-the-forgotten-sea-2",
           "label": "The Forgotten Sea #2",
           "link": "https://hollowknight.wiki/w/Wishes",
+          "missable": true,
           "type": "quest"
         },
         {
-          "act": 2,
-          "description": "Wayfarer wish, step 3 of 3.",
+          "act": 3,
+          "description": "Report back to Couriers Tipp and Pill in Bellhart.",
           "flag": "Courier Bay Access Pt2",
           "icon": "quest/wayfarer.png",
           "id": "wish-the-forgotten-sea-3",
           "label": "The Forgotten Sea #3",
           "link": "https://hollowknight.wiki/w/Wishes",
+          "missable": true,
           "type": "quest"
         },
         {
           "act": 2,
-          "description": "Wayfarer wish from the Sea of Sorrow update.",
+          "description": "Help the reelers lost near Gamorga. Travel to their raft with the Boatbug of Pharloom Bay.",
           "flag": "Obtain Lightning Shield",
           "icon": "quest/wayfarer.png",
           "id": "wish-bugs-adrift",
@@ -602,22 +635,34 @@
         },
         {
           "act": 2,
-          "description": "Gather 6 Groll Eggs. Rewards a Pale Rosary Necklace.",
+          "description": "Gather 6 Groll Eggs from the cliffs above Pharloom Bay (Bay_02) and turn them in at the Pharloom Bay wishwall. Rewards a Pale Rosary Necklace.",
           "flag": "Bay Gull Eggs",
           "icon": "quest/Gather.png",
           "id": "wish-egg-gathering",
           "label": "Egg Gathering",
           "link": "https://hollowknight.wiki/w/Wishes",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.197,
+            "y": 0.156,
+            "zoom": 2
+          },
           "type": "quest"
         },
         {
           "act": 2,
-          "description": "Gather 4 Squib Jigs. Rewards the Salt Satchel.",
+          "description": "Gather 4 Squib Jigs from Pharloom Bay (Bay_06), Clambite Cove, Sharpshoal Reef and the Twin Isles, then turn them in at the Pharloom Bay wishwall. Rewards the Salt Satchel.",
           "flag": "Retrieve Fishing Hooks",
           "icon": "quest/Gather.png",
           "id": "wish-retrieve-squib-jigs",
           "label": "Retrieve Squib Jigs",
           "link": "https://hollowknight.wiki/w/Wishes",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.211,
+            "y": 0.287,
+            "zoom": 2
+          },
           "type": "quest"
         }
       ],
@@ -792,22 +837,34 @@
         },
         {
           "act": 2,
-          "description": "Grand hunt wish, step 1 of 2.",
+          "description": "Speak to Gurly inside the Salty Shell tavern.",
           "flag": "Giant Gull Hunt Pre",
           "icon": "quest/Grand_Hunt_Quest_Icon.png",
           "id": "wish-abersham-the-insatiable-1",
           "label": "Abersham the Insatiable #1",
           "link": "https://hollowknight.wiki/w/Wishes",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.431,
+            "y": 0.739,
+            "zoom": 2
+          },
           "type": "quest"
         },
         {
           "act": 2,
-          "description": "Grand hunt wish, step 2 of 2. Bring the Groll Plume.",
+          "description": "Hunt Abersham atop The Pillars and bring its Groll Plume to Gurly at the Salty Shell.",
           "flag": "Giant Gull Hunt",
           "icon": "quest/Grand_Hunt_Quest_Icon.png",
           "id": "wish-abersham-the-insatiable-2",
           "label": "Abersham the Insatiable #2",
           "link": "https://hollowknight.wiki/w/Wishes",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.821,
+            "y": 0.71,
+            "zoom": 2
+          },
           "type": "quest"
         }
       ],
@@ -889,22 +946,34 @@
         },
         {
           "act": 2,
-          "description": "Donate wish in Pharloom Bay.",
+          "description": "Donate 360 Rosaries at the Pharloom Bay wishwall.",
           "flag": "Bay Donation 1",
           "icon": "quest/donate.png",
           "id": "wish-mercy-for-the-scoured",
           "label": "Mercy for the Scoured",
           "link": "https://hollowknight.wiki/w/Wishes",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.211,
+            "y": 0.287,
+            "zoom": 2
+          },
           "type": "quest"
         },
         {
           "act": 2,
-          "description": "Donate wish in Pharloom Bay.",
+          "description": "Donate 580 Rosaries at the Pharloom Bay wishwall to rebuild the town.",
           "flag": "Bay Donation 2",
           "icon": "quest/donate.png",
           "id": "wish-rebuilding-the-bay",
           "label": "Rebuilding the Bay",
           "link": "https://hollowknight.wiki/w/Wishes",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.211,
+            "y": 0.287,
+            "zoom": 2
+          },
           "type": "quest"
         }
       ],
@@ -988,7 +1057,7 @@
         },
         {
           "act": 2,
-          "description": "Courier delivery to Pharloom Bay.",
+          "description": "Courier delivery: bring 5 supplies to Brack in Pharloom Bay. Rewards 410 Rosaries.",
           "flag": "Courier Delivery Bay",
           "icon": "quest/Delivery.png",
           "id": "wish-pharloom-bay-supplies",
@@ -1055,12 +1124,18 @@
         },
         {
           "act": 2,
-          "description": "Catch 12 reelbugs for the attendant of Saltbreak Manor. Rewards a Memory Locket.",
+          "description": "Catch 12 kinds of reelbug with the Linecaster and show them to Saltservant Scratch, inside Saltbreak Manor (Bay_Mansion_Interior), in the upper right of the room. Rewards a Memory Locket.",
           "flag": "Bay Linecaster",
           "icon": "quest/Catch_Quest_Icon.png",
           "id": "wish-reelers-rite",
           "label": "Reeler's Rite",
           "link": "https://hollowknight.wiki/w/Reeler's_Rite",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.217,
+            "y": 0.774,
+            "zoom": 2
+          },
           "type": "quest"
         }
       ],

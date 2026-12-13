@@ -1064,13 +1064,20 @@
         },
         {
           "act": 2,
-          "description": "Skewer enemies with the needle and follow up with rending cuts.",
+          "description": "Reward for the Strength of the Sea wish. Claim it at the crest shrine in Scourer's Fort (Bay_Fort_08), at the top of the room.",
           "flag": "Seafarer",
           "icon": "icons/Seafarer_Crest.png",
           "id": "crest-seafarer",
           "label": "Seafarer Crest",
           "link": "https://hollowknight.wiki/w/Seafarer_Crest",
           "mapCategory": "crests",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.432,
+            "y": 0.106,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "tool"
         }
       ],
@@ -1911,24 +1918,38 @@
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow tool. Sold in the Pharloom Bay shop for 360 Rosaries, and also found in Scourer's Fort (Bay_Fort_11).",
+          "description": "Sold by Squill in the Pharloom Bay shop for 360 Rosaries. Also found in Scourer's Fort (Bay_Fort_11), on the right side of the room.",
           "flag": "Dustpilo",
           "icon": "icons/Saltpillo.png",
           "id": "red-saltpillo",
           "label": "Saltpillo",
           "link": "https://hollowknight.wiki/w/Saltpillo",
           "mapCategory": "red-tools",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.474,
+            "y": 0.221,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "tool"
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow tool. Used to catch reelbugs.",
+          "description": "Given by Saltservant Scratch, inside Saltbreak Manor (Bay_Mansion_Interior), in the upper right of the room, when you take on the Reeler's Rite wish. Used to catch reelbugs.",
           "flag": "Linecaster",
           "icon": "icons/Linecaster.png",
           "id": "red-linecaster",
           "label": "Linecaster",
           "link": "https://hollowknight.wiki/w/Linecaster",
           "mapCategory": "red-tools",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.217,
+            "y": 0.774,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "tool"
         }
       ],
@@ -2359,24 +2380,38 @@
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow tool. Reward for the Retrieve Squib Jigs wish.",
+          "description": "Reward for the Retrieve Squib Jigs wish on the Pharloom Bay wishwall. The 4 Squib Jigs are in Pharloom Bay (Bay_06), Clambite Cove, Sharpshoal Reef and the Twin Isles.",
           "flag": "Salt Satchel",
           "icon": "icons/Salt_Satchel.png",
           "id": "blue-salt-satchel",
           "label": "Salt Satchel",
           "link": "https://hollowknight.wiki/w/Salt_Satchel",
           "mapCategory": "blue-tools",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.211,
+            "y": 0.287,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "tool"
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow tool. Found in the Drowned Depths, in the room where Plasmidia is fought.",
+          "description": "Lies in the Drowned Depths (Bay_Cave_10), at the bottom of the room, after the Plasmidia fight.",
           "flag": "Deep Pearl",
           "icon": "icons/Deep_Pearl.png",
           "id": "blue-deep-pearl",
           "label": "Deep Pearl",
           "link": "https://hollowknight.wiki/w/Deep_Pearl",
           "mapCategory": "blue-tools",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.246,
+            "y": 0.596,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "tool"
         }
       ],
@@ -2637,13 +2672,20 @@
         },
         {
           "act": 2,
-          "description": "Sea of Sorrow tool. Sold in the Pharloom Bay shop for 350 Rosaries. Signals when treasure is nearby.",
+          "description": "Sold by Squill in the Pharloom Bay shop (Bay_Shop) for 350 Rosaries. Signals when treasure is nearby.",
           "flag": "Treasure Tracker",
           "icon": "icons/Trextant.png",
           "id": "yellow-trextant",
           "label": "Trextant",
           "link": "https://hollowknight.wiki/w/Trextant",
           "mapCategory": "yellow-tools",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.201,
+            "y": 0.288,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "tool"
         }
       ],

@@ -6,13 +6,20 @@
       "items": [
         {
           "act": 2,
-          "description": "Boss from the Sea of Sorrow update.",
+          "description": "Attacks the Salty Shell first, then is hunted atop The Pillars (Bay_Island_Pillars).",
           "flag": "defeatedBayGull",
           "icon": "boss/Abersham_the_Insatiable.png",
           "id": "abersham_the_insatiable",
           "label": "Abersham the Insatiable",
           "link": "https://hollowknight.wiki/w/Abersham_the_Insatiable",
           "mapCategory": "boss",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.821,
+            "y": 0.71,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -71,7 +78,7 @@
         },
         {
           "act": 2,
-          "description": "Boss from the Sea of Sorrow update.",
+          "description": "Fought at Hatchery Rock after the Dauntilus is stopped.",
           "flag": "Pirate Boss",
           "icon": "boss/Captain_Blueblood.png",
           "id": "captain_blueblood",
@@ -155,13 +162,20 @@
         },
         {
           "act": 2,
-          "description": "Boss from the Sea of Sorrow update.",
+          "description": "Fought in the Drowned Depths (Bay_Cave_11), in the upper right of the room.",
           "flag": "defeatedKelpPirateCrew",
           "icon": "boss/Dreadclaw.png",
           "id": "dreadclaw",
           "label": "Dreadclaw",
           "link": "https://hollowknight.wiki/w/Dreadclaw",
           "mapCategory": "boss",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.446,
+            "y": 0.405,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "boss"
         },
         {
@@ -476,25 +490,39 @@
         },
         {
           "act": 2,
-          "description": "Boss from the Sea of Sorrow update.",
+          "description": "Fought in the caves beneath Gamorga (Bay_Island_Basement).",
           "flag": "Blueblood Whale",
           "icon": "boss/Plasmalax.png",
           "id": "plasmalax",
           "label": "Plasmalax",
           "link": "https://hollowknight.wiki/w/Plasmalax",
           "mapCategory": "boss",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.804,
+            "y": 0.546,
+            "zoom": 2
+          },
           "required": 1,
+          "showOnMap": true,
           "type": "journal"
         },
         {
           "act": 2,
-          "description": "Boss from the Sea of Sorrow update.",
+          "description": "Fought in the deepest part of the Drowned Depths (Bay_Cave_10).",
           "flag": "defeatedBlueAngel",
           "icon": "boss/Plasmidia.png",
           "id": "plasmidia",
           "label": "Plasmidia",
           "link": "https://hollowknight.wiki/w/Plasmidia",
           "mapCategory": "boss",
+          "mapViewer": {
+            "src": "assets/ui/sea_of_sorrow_map.png",
+            "x": 0.249,
+            "y": 0.569,
+            "zoom": 2
+          },
+          "showOnMap": true,
           "type": "boss"
         },
         {
